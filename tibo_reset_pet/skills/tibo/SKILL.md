@@ -1,6 +1,6 @@
 ---
 name: tibo
-description: 打开 Tibo 桌宠，查询和翻译 @thsottiaux 的 X 动态，分析 Codex 额度公告的生效时间、时区和倒计时。
+description: Launch Tibo Reset Pet on Windows, read or translate X (Twitter) posts by Thibault Sottiaux (@thsottiaux), and summarize his Codex usage limit updates. Use for questions about Tibo’s quota reset announcements, local reset times, and countdowns. 打开 Tibo 桌宠，查询和翻译动态，分析 Codex 额度重置公告的生效时间、时区和倒计时。
 ---
 
 在本文件所在目录向上两级找到插件根目录。在 Windows 上，用户要求启动时，在该目录运行 `Start-Process pythonw.exe -WorkingDirectory (Get-Location).Path -ArgumentList "desk.pyw" -WindowStyle Hidden`。桌宠是独立置顶窗口。

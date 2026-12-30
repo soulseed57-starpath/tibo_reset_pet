@@ -1,5 +1,7 @@
 # Tibo Reset Pet
 
+[English quick start](README.en.md) · Follow Tibo’s Codex quota reset announcements on X with a Windows desktop pet, post translations, and a countdown in your local time.
+
 **在 Windows 桌面看 Tibo 的 Codex 动态。** 平时他抱着一台薄荷绿笔记本。有新帖时，他会把红色 RESET 按钮放在腿间，双手按下，再抱回笔记本。点气泡可以看原文、译文和发布时间。
 
 <p align="center">
@@ -46,7 +48,7 @@ codex plugin add tibo-desk@tibo-local
 | 点气泡或右键选“动态列表” | 打开动态列表，搜索原文或译文，点“额度”筛选相关消息 |
 | 点列表中的一条动态 | 切换气泡，查看详情。点“原帖”在浏览器打开 X |
 | 右键人物或气泡 | 打开动态列表、立即刷新、前后翻页、回到最新或退出 |
-| 右键 → 翻译语言 | 选择简体中文、繁体中文、英语、日语、韩语、法语、德语、西班牙语、葡萄牙语、意大利语、俄语或阿拉伯语 |
+| 右键 → 翻译语言 | 同时切换界面和译文语言，支持简体中文、繁体中文、英语、日语、韩语、法语、德语、西班牙语、葡萄牙语、意大利语、俄语或阿拉伯语 |
 | 右键 → 显示消息气泡 | 隐藏或恢复气泡，不影响接收新帖 |
 
 默认每 5 分钟读取一次[第三方 RSS](https://www.nitter.cf/thsottiaux/rss)。服务可能延迟、缺帖或停服，退出后停止检查。多条新帖按发布时间从早到晚依次提醒，重复刷新不会反复提示。历史消息由你主动选择。

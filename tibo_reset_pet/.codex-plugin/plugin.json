@@ -1,14 +1,37 @@
 {
   "name": "tibo-desk",
   "version": "1.8.0",
-  "description": "Tibo 桌宠与 X 动态阅读器",
+  "description": "Follow Tibo’s Codex usage limit and quota reset announcements on X with a Windows desktop pet. Translate posts and see reset times in your time zone.",
+  "repository": "https://github.com/soulseed57-starpath/tibo_reset_pet",
+  "keywords": [
+    "tibo",
+    "thsottiaux",
+    "thibault-sottiaux",
+    "codex",
+    "codex-reset",
+    "quota-reset",
+    "usage-limits",
+    "rate-limits",
+    "reset-countdown",
+    "desktop-pet",
+    "windows",
+    "twitter",
+    "rss",
+    "translation",
+    "桌宠",
+    "额度重置",
+    "重置倒计时",
+    "动态提醒"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Tibo Reset Pet",
-    "shortDescription": "打开桌宠、查看近期动态并翻译",
+    "shortDescription": "Track Tibo’s Codex reset news with a Windows desktop pet",
+    "longDescription": "Get a desktop alert when Thibault Sottiaux (@thsottiaux) posts on X (Twitter). Search past posts, translate updates, and compare Pacific and local times. When Tibo announces a specific reset time, the pet shows a countdown. This unofficial plugin can’t check or reset your personal quota.\n\nTibo 桌宠支持动态提醒、多语言翻译和 Codex 额度重置倒计时。",
     "defaultPrompt": [
-      "打开 Tibo 桌宠",
-      "总结 Tibo 最近的额度消息"
+      "Open Tibo Reset Pet on Windows",
+      "When is Tibo’s latest announced Codex reset in my time zone?",
+      "总结 Tibo 最近的额度重置公告，换算成本地时间"
     ]
   }
 }
