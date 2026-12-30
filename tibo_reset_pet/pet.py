@@ -8,6 +8,7 @@ from tkinter.font import Font
 
 from PIL import Image, ImageTk
 
+from .i18n import DEFAULT, translate_ui
 from .post_time import live_clocks
 from .settings import ANIMATION as anim
 from .settings import ASSETS, UI
@@ -36,6 +37,7 @@ class Pet:
         self, root, position, save_position, open_list, toggle_bubbles, record=False
     ):
         self.root = root
+        self.language = DEFAULT
         self.open_list = open_list
         self.toggle_bubbles = toggle_bubbles
         self.save_position = save_position
@@ -187,6 +189,7 @@ class Pet:
         )
 
     def bubble(self, title, text, language, event=None):
+        self.language = language
         c = self.bubble_canvas
         if self.countdown is not None:
             self.root.after_cancel(self.countdown)
@@ -207,7 +210,7 @@ class Pet:
             20,
             12,
             anchor="nw",
-            text=title,
+            text=title, width=292,
             font=font(-12, True),
             fill=UI["accent"],
             tags="bubble",
@@ -224,9 +227,14 @@ class Pet:
 
         def tick():
             now = time.time()
-            c.itemconfigure(clocks, text=live_clocks(now))
+            c.itemconfigure(clocks, text=live_clocks(now, language))
             if event:
-                c.itemconfigure(footer, text=event.display(now))
+                c.itemconfigure(footer, text=event.display(now, language))
+                size = 11
+                c.itemconfigure(footer, font=font(-size, True))
+                while c.bbox(footer)[2] + 4 >= c.bbox(clocks)[0] and size > 8:
+                    size -= 1
+                    c.itemconfigure(footer, font=font(-size, True))
             self.countdown = self.root.after(1000 - int(now % 1 * 1000), tick)
 
         tick()
@@ -281,9 +289,12 @@ class Pet:
             return
         pose, delay = anim["beats"][index]
         self.c.itemconfigure(self.item, image=self.poses[pose])
-        self.box(self.c, 232, 257, 94, 30, 14, UI["badge"], "impact")
+        caption = translate_ui(self.language, message)
+        badge_font = font(-13, True)
+        width = max(94, Font(font=badge_font).measure(caption) + 16)
+        self.box(self.c, 326 - width, 257, width, 30, 14, UI["badge"], "impact")
         self.c.create_text(
-            279, 272, text=message, font=font(10, True), fill="white", tags="impact"
+            326 - width / 2, 272, text=caption, font=badge_font, fill="white", tags="impact"
         )
         if index in anim["impact_frames"]:
             radius = 76 + 9 * anim["impact_frames"].index(index)

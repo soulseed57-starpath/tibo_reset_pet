@@ -4,12 +4,14 @@ import tempfile
 import time
 
 from .feed import fetch, link
+from .i18n import DEFAULT, translate_ui
 from .post_time import publication, schedule
 from .settings import FEED
 from .storage import History
 
 
 def latest(history):
+    language = history.state.get("lang", DEFAULT)
     try:
         history.merge(fetch())
         print("RSS · local time")
@@ -18,14 +20,14 @@ def latest(history):
     for key in history.ids()[: FEED["latest_count"]]:
         post = history.posts[key]
         print(
-            publication(post["ts"]),
+            publication(post["ts"], language=language),
             link(key),
             post["text"],
         )
         event = schedule(post)
         if event:
-            print(f"公告时间 {event.target:%Y-%m-%d %H:%M %Z}")
-            print(event.display(time.time()))
+            print(f"{translate_ui(language, '公告时间')} {event.target:%Y-%m-%d %H:%M %Z}")
+            print(event.display(time.time(), language))
 
 
 def main():

@@ -1,6 +1,8 @@
 """Load the plugin by location, including in version-numbered Codex cache folders."""
 
 import importlib.util
+import json
+import os
 import sys
 from pathlib import Path
 
@@ -25,7 +27,17 @@ if __name__ == "__main__":
             raise
         from tkinter import messagebox
 
-        messagebox.showerror(
-            "Tibo Reset Pet", f"启动失败，请检查 config.json 和 Python 依赖。\n{exc}"
-        )
+        message = "启动失败，请检查 config.json 和 Python 依赖。"
+        try:
+            from tibo_reset_pet.i18n import translate_ui
+            from tibo_reset_pet.settings import CONFIG, TRANSLATION
+
+            storage = CONFIG["storage"]
+            directory = Path(os.environ["LOCALAPPDATA"]) / storage["directory"]
+            path = directory / storage["filename"]
+            state = json.loads(path.read_text("utf-8-sig")) if path.exists() else {}
+            message = translate_ui(state.get("lang", TRANSLATION["language"]), message)
+        except Exception:
+            pass  # Configuration or dependencies may be the cause of startup failure.
+        messagebox.showerror("Tibo Reset Pet", f"{message}\n{exc}")
         raise SystemExit(1)

@@ -46,7 +46,9 @@ class App:
             self.toggle_bubbles,
             record,
         )
-        self.menu, self.languages = context_menu(self)
+        self.menu, self.languages, self.localize_menu = context_menu(self)
+        self.panel.localize(language)
+        self.localize_menu()
         self.panel.search.trace_add("write", lambda *_: self.rebuild())
         self.rebuild()
         if not offline:
@@ -60,7 +62,7 @@ class App:
         try:
             self.history.save()
         except OSError:
-            self.panel.notice.config(text="本地保存失败，请检查目录权限和磁盘空间。")
+            self.panel.set_notice("本地保存失败，请检查目录权限和磁盘空间。")
 
     def save_position(self, pos):
         self.history.state["pos"] = pos
@@ -80,6 +82,10 @@ class App:
         self.rebuild()
 
     def change_language(self):
+        language = self.language.get()
+        self.panel.localize(language)
+        self.localize_menu()
+        self.update_notice()
         self.settings()
         self.request()
 
@@ -91,13 +97,13 @@ class App:
         post = self.history.posts[self.current]
         language = self.language.get()
         tr = post.get(language)
-        tag = classify(post["text"])["label"]
+        tag = self.panel.tr(classify(post["text"])["label"])
         self.panel.display(self.current, post, language, tag)
         suffix = tag or ("GPT" if tr else "")
         title = "Tibo" + ("   ·   " + suffix if suffix else "")
-        title += "\n" + publication(post["ts"], compact=True)
+        title += "\n" + publication(post["ts"], compact=True, language=language)
         text = tr or (
-            "正在翻译成" + language + "…"
+            self.panel.tr("正在翻译成{lang}…", lang=language)
             if (self.current, language) in self.pending
             else post["text"]
         )
@@ -113,8 +119,18 @@ class App:
             self.reacted = True
             self.pet.play(message)
 
+    def update_notice(self):
+        language = self.language.get()
+        if (self.current, language) in self.pending:
+            self.panel.set_notice("正在调用 Codex…")
+        elif self.history.posts[self.current].get(language):
+            self.panel.set_notice("已收到译文")
+        else:
+            self.panel.set_notice("翻译使用本机 Codex 额度，译文保存在本地。")
+
     def choose(self, key, fresh=False):
         self.current = key
+        self.update_notice()
         self.pet.reset()
         self.reacted = False
         self.render()
@@ -138,7 +154,7 @@ class App:
         ):
             return
         self.pending.add(job)
-        self.panel.notice.config(text="正在调用 Codex…")
+        self.panel.set_notice("正在调用 Codex…")
         self.render()
         self.jobs.put((self.current, language, post["text"]))
 
@@ -156,13 +172,14 @@ class App:
         if text:
             self.history.posts[key][language] = text
             self.persist()
-            self.panel.notice.config(text="已收到译文  ·  " + language)
+            if language == self.language.get() and key == self.current:
+                self.panel.set_notice("已收到译文")
             self.rebuild()
             if key == self.current:
                 self.react()
-        else:
-            self.panel.notice.config(
-                text="翻译失败，请检查 Codex 登录、网络和剩余额度。"
+        elif language == self.language.get() and key == self.current:
+            self.panel.set_notice(
+                "翻译失败，请检查 Codex 登录、网络和剩余额度。"
             )
             self.render()
 
@@ -170,7 +187,7 @@ class App:
         if self.offline or self.busy:
             return
         self.busy = True
-        self.panel.status.config(text="正在同步 X 公开动态…")
+        self.panel.set_status("正在同步 X 公开动态…")
 
         def run():
             try:
@@ -196,13 +213,16 @@ class App:
     def received(self, data):
         self.busy = False
         if not data:
-            self.panel.status.config(text="同步失败 · 显示本地记录，稍后自动重试")
+            self.panel.set_status("同步失败 · 显示本地记录，稍后自动重试")
             return
         self.alerts.extend(self.history.merge(data))
         self.persist()
         self.rebuild()
-        self.panel.status.config(
-            text=f"上次同步 {time.strftime('%H:%M:%S')}   ·   {len(self.history.posts)} 条   ·   每 {FEED['poll_seconds'] / 60:g} 分钟检查，源可能延迟"
+        self.panel.set_status(
+            "上次同步 {time} · {count} 条 · 每 {minutes} 分钟检查，源可能延迟",
+            time=time.strftime("%H:%M:%S"),
+            count=len(self.history.posts),
+            minutes=f"{FEED['poll_seconds'] / 60:g}",
         )
         if self.alert_timer is None:
             self.show_next()

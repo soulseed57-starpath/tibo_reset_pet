@@ -8,6 +8,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from .detector import classify
+from .i18n import DEFAULT, translate_ui
 
 PACIFIC = ZoneInfo("America/Los_Angeles")
 ZONES = {
@@ -23,20 +24,22 @@ CLOCK = re.compile(
 )
 
 
-def live_clocks(ts):
+def live_clocks(ts, language=DEFAULT):
     now = datetime.fromtimestamp(ts, timezone.utc)
     return (
-        f"本地 {now.astimezone():%m-%d %H:%M:%S}\n"
-        f"美西 {now.astimezone(PACIFIC):%m-%d %H:%M:%S}"
+        f"{translate_ui(language, '本地')} {now.astimezone():%m-%d %H:%M:%S}\n"
+        f"{translate_ui(language, '美西')} {now.astimezone(PACIFIC):%m-%d %H:%M:%S}"
     )
 
 
-def publication(ts, compact=False):
+def publication(ts, compact=False, language=DEFAULT):
     local = datetime.fromtimestamp(ts, timezone.utc).astimezone()
     west = datetime.fromtimestamp(ts, PACIFIC)
+    here = translate_ui(language, "本地")
+    pacific = translate_ui(language, "美西" if compact else "美西参考")
     if compact:
-        return f"本地 {local:%m-%d %H:%M}  /  美西 {west:%m-%d %H:%M %Z}"
-    return f"本地 {local:%Y-%m-%d %H:%M %z}\n美西参考 {west:%Y-%m-%d %H:%M %Z}"
+        return f"{here} {local:%m-%d %H:%M}  /  {pacific} {west:%m-%d %H:%M %Z}"
+    return f"{here} {local:%Y-%m-%d %H:%M %z}\n{pacific} {west:%Y-%m-%d %H:%M %Z}"
 
 
 @dataclass(frozen=True)
@@ -44,17 +47,18 @@ class Schedule:
     target: datetime
     deadline: bool
 
-    def display(self, now):
+    def display(self, now, language=DEFAULT):
         local = self.target.astimezone()
         label = "最晚生效" if self.deadline else "预计生效"
         seconds = math.ceil(self.target.timestamp() - now)
         if seconds > 0:
             hours, rest = divmod(seconds, 3600)
             minutes, seconds = divmod(rest, 60)
-            status = f"倒计时 {hours:02}:{minutes:02}:{seconds:02}"
+            status = f"{translate_ui(language, '倒计时')} {hours:02}:{minutes:02}:{seconds:02}"
         else:
             status = "已到最晚生效时间" if self.deadline else "按公告已生效"
-        return f"{label} · 本地 {local:%m-%d %H:%M}\n{status}"
+            status = translate_ui(language, status)
+        return f"{translate_ui(language, label)} · {translate_ui(language, '本地')} {local:%m-%d %H:%M}\n{status}"
 
 
 MONTHS = {name.lower(): i for i, name in enumerate(calendar.month_name) if i}
