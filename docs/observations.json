@@ -1,0 +1,273 @@
+{
+  "sources": [
+    "https://www.codexreset-news.com/api/v1/tibo/history",
+    "https://codex-reset.com/api/feed"
+  ],
+  "coverage": {
+    "unique_posts": 562,
+    "from": "2025-09-17T04:02:52Z",
+    "to": "2026-12-30T01:40:43Z",
+    "complete_history": false,
+    "verification": {
+      "agent_direct_view": 440,
+      "third_party_copy": 122
+    },
+    "events": 95
+  },
+  "word_counts": {
+    "reset": {
+      "posts": 98,
+      "direct_view": 26,
+      "example": "https://x.com/thsottiaux/status/2137714741552595054"
+    },
+    "resets": {
+      "posts": 10,
+      "direct_view": 5,
+      "example": "https://x.com/thsottiaux/status/2131494304573215049"
+    },
+    "resetting": {
+      "posts": 1,
+      "direct_view": 0,
+      "example": "https://x.com/thsottiaux/status/2039248564967424483"
+    },
+    "reseting": {
+      "posts": 1,
+      "direct_view": 0,
+      "example": "https://x.com/thsottiaux/status/2031216405266481489"
+    },
+    "reseted": {
+      "posts": 1,
+      "direct_view": 0,
+      "example": "https://x.com/thsottiaux/status/2093014447833116908"
+    },
+    "button": {
+      "posts": 3,
+      "direct_view": 2,
+      "example": "https://x.com/thsottiaux/status/2135894450614550969"
+    },
+    "pressed": {
+      "posts": 2,
+      "direct_view": 1,
+      "example": "https://x.com/thsottiaux/status/2137338978378641753"
+    },
+    "propagated": {
+      "posts": 8,
+      "direct_view": 3,
+      "example": "https://x.com/thsottiaux/status/2138086935554113935"
+    },
+    "propagate": {
+      "posts": 1,
+      "direct_view": 1,
+      "example": "https://x.com/thsottiaux/status/2127987172976529572"
+    },
+    "propagating": {
+      "posts": 1,
+      "direct_view": 0,
+      "example": "https://x.com/thsottiaux/status/2075330198887940337"
+    },
+    "banked": {
+      "posts": 22,
+      "direct_view": 9,
+      "example": "https://x.com/thsottiaux/status/2125853628250599730"
+    },
+    "lands": {
+      "posts": 5,
+      "direct_view": 4,
+      "example": "https://x.com/thsottiaux/status/2136995950824673692"
+    },
+    "landed": {
+      "posts": 9,
+      "direct_view": 3,
+      "example": "https://x.com/thsottiaux/status/2131602423676641488"
+    },
+    "landing": {
+      "posts": 8,
+      "direct_view": 2,
+      "example": "https://x.com/thsottiaux/status/2136595292728484104"
+    },
+    "limit": {
+      "posts": 9,
+      "direct_view": 2,
+      "example": "https://x.com/thsottiaux/status/2132177882277662828"
+    },
+    "limits": {
+      "posts": 32,
+      "direct_view": 3,
+      "example": "https://x.com/thsottiaux/status/2125784147889393806"
+    },
+    "usage": {
+      "posts": 56,
+      "direct_view": 14,
+      "example": "https://x.com/thsottiaux/status/2132328102026199477"
+    },
+    "weekly": {
+      "posts": 9,
+      "direct_view": 2,
+      "example": "https://x.com/thsottiaux/status/2132177882277662828"
+    },
+    "global": {
+      "posts": 13,
+      "direct_view": 2,
+      "example": "https://x.com/thsottiaux/status/2132327938427425201"
+    },
+    "midnight": {
+      "posts": 2,
+      "direct_view": 2,
+      "example": "https://x.com/thsottiaux/status/2115273253711409208"
+    },
+    "eod": {
+      "posts": 5,
+      "direct_view": 1,
+      "example": "https://x.com/thsottiaux/status/2127987172976529572"
+    },
+    "done": {
+      "posts": 17,
+      "direct_view": 11,
+      "example": "https://x.com/thsottiaux/status/2136995950824673692"
+    },
+    "applied": {
+      "posts": 4,
+      "direct_view": 1,
+      "example": "https://x.com/thsottiaux/status/2112592264686149749"
+    },
+    "confirmed": {
+      "posts": 9,
+      "direct_view": 2,
+      "example": "https://x.com/thsottiaux/status/2128395632465576043"
+    },
+    "restoring": {
+      "posts": 1,
+      "direct_view": 0,
+      "example": "https://x.com/thsottiaux/status/2077607697487188198"
+    },
+    "deposited": {
+      "posts": 1,
+      "direct_view": 0,
+      "example": "https://x.com/thsottiaux/status/2067399435009622521"
+    },
+    "stacked": {
+      "posts": 1,
+      "direct_view": 0,
+      "example": "https://x.com/thsottiaux/status/2071381664853319742"
+    },
+    "credited": {
+      "posts": 1,
+      "direct_view": 0,
+      "example": "https://x.com/thsottiaux/status/2090766694897619318"
+    },
+    "loaded": {
+      "posts": 2,
+      "direct_view": 0,
+      "example": "https://x.com/thsottiaux/status/2107913674593644711"
+    }
+  },
+  "context_only": [
+    "lands",
+    "landed",
+    "landing",
+    "limit",
+    "limits",
+    "usage",
+    "weekly",
+    "global",
+    "midnight",
+    "eod",
+    "done",
+    "applied",
+    "confirmed",
+    "restoring",
+    "deposited",
+    "stacked",
+    "credited",
+    "loaded"
+  ],
+  "archive_rules": {
+    "question": {
+      "hits": 1,
+      "examples": [
+        "https://x.com/thsottiaux/status/2136713824992731588"
+      ]
+    },
+    "excluded": {
+      "hits": 8,
+      "examples": [
+        "https://x.com/thsottiaux/status/2135894450614550969",
+        "https://x.com/thsottiaux/status/2120410480204525936",
+        "https://x.com/thsottiaux/status/2120410006273380750"
+      ]
+    },
+    "mixed": {
+      "hits": 2,
+      "examples": [
+        "https://x.com/thsottiaux/status/2071740419030053227",
+        "https://x.com/thsottiaux/status/2067399435009622521"
+      ]
+    },
+    "hard": {
+      "hits": 2,
+      "examples": [
+        "https://x.com/thsottiaux/status/2071381664853319742",
+        "https://x.com/thsottiaux/status/2001114683047317723"
+      ]
+    },
+    "banked": {
+      "hits": 16,
+      "examples": [
+        "https://x.com/thsottiaux/status/2125853628250599730",
+        "https://x.com/thsottiaux/status/2125784147889393806",
+        "https://x.com/thsottiaux/status/2125299248782778588"
+      ]
+    },
+    "scheduled": {
+      "hits": 29,
+      "examples": [
+        "https://x.com/thsottiaux/status/2137714741552595054",
+        "https://x.com/thsottiaux/status/2137685978311720999",
+        "https://x.com/thsottiaux/status/2136995950824673692"
+      ]
+    },
+    "pressed": {
+      "hits": 1,
+      "examples": [
+        "https://x.com/thsottiaux/status/2031605592352313567"
+      ]
+    },
+    "implicit_press": {
+      "hits": 1,
+      "examples": [
+        "https://x.com/thsottiaux/status/2137338978378641753"
+      ]
+    },
+    "propagating": {
+      "hits": 2,
+      "examples": [
+        "https://x.com/thsottiaux/status/2138086935554113935",
+        "https://x.com/thsottiaux/status/2075330198887940337"
+      ]
+    },
+    "completed": {
+      "hits": 22,
+      "examples": [
+        "https://x.com/thsottiaux/status/2131602423676641488",
+        "https://x.com/thsottiaux/status/2128395632465576043",
+        "https://x.com/thsottiaux/status/2097043464538264003"
+      ]
+    },
+    "announced": {
+      "hits": 16,
+      "examples": [
+        "https://x.com/thsottiaux/status/2112432076767289678",
+        "https://x.com/thsottiaux/status/2110595554036400151",
+        "https://x.com/thsottiaux/status/2109132167112782291"
+      ]
+    },
+    "context": {
+      "hits": 12,
+      "examples": [
+        "https://x.com/thsottiaux/status/2138064766333804799",
+        "https://x.com/thsottiaux/status/2136950577896870018",
+        "https://x.com/thsottiaux/status/2136950463580999714"
+      ]
+    }
+  }
+}

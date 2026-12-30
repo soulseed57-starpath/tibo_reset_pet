@@ -1,0 +1,5745 @@
+{
+  "coverage": {
+    "unique_posts": 562,
+    "from": "2025-09-17T04:02:52Z",
+    "to": "2026-12-30T01:40:43Z",
+    "complete_history": false,
+    "verification": {
+      "agent_direct_view": 440,
+      "third_party_copy": 122
+    },
+    "events": 95
+  },
+  "attribution": "Data: codex-reset.com",
+  "sources": [
+    "https://www.codexreset-news.com/api/v1/tibo/history",
+    "https://codex-reset.com/api/feed"
+  ],
+  "posts": [
+    {
+      "id": "2138087855608275015",
+      "date": "2026-12-30T01:40:43Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2138087855608275015",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2138086935554113935",
+      "date": "2026-12-30T01:37:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "rule": "propagating",
+      "pattern": 0,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2138064766333804799",
+      "date": "2026-12-30T00:08:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2138064766333804799",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "hint"
+    },
+    {
+      "id": "2138024890246799435",
+      "date": "2026-12-29T21:30:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2138024890246799435",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2137980066672112019",
+      "date": "2026-12-29T18:32:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2137980066672112019",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2137718503365054966",
+      "date": "2026-12-29T01:13:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2137718503365054966",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2137716780995125550",
+      "date": "2026-12-29T01:06:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2137716780995125550",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2137714741552595054",
+      "date": "2026-12-29T00:58:05Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "rule": "scheduled",
+      "pattern": 1,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2137685978311720999",
+      "date": "2026-12-28T23:03:48Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "rule": "scheduled",
+      "pattern": 2,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2137338978378641753",
+      "date": "2026-12-28T00:04:56Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "rule": "implicit_press",
+      "pattern": 0,
+      "archive_tag": "hint"
+    },
+    {
+      "id": "2137032230476333092",
+      "date": "2026-12-27T03:46:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2137032230476333092",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2137031908076986797",
+      "date": "2026-12-27T03:44:45Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2137031908076986797",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136996318010884315",
+      "date": "2026-12-27T01:23:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136996318010884315",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136995950824673692",
+      "date": "2026-12-27T01:21:52Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "rule": "scheduled",
+      "pattern": 4,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2136995636528726368",
+      "date": "2026-12-27T01:20:37Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136995636528726368",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136995622184190262",
+      "date": "2026-12-27T01:20:34Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136995622184190262",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136995607223169235",
+      "date": "2026-12-27T01:20:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136995607223169235",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136995593327456383",
+      "date": "2026-12-27T01:20:27Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136995593327456383",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136951193494839677",
+      "date": "2026-12-26T22:24:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136951193494839677",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136950577896870018",
+      "date": "2026-12-26T22:21:35Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136950577896870018",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2136950463580999714",
+      "date": "2026-12-26T22:21:07Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136950463580999714",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136896907243102428",
+      "date": "2026-12-26T18:48:18Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136896907243102428",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136714611739308541",
+      "date": "2026-12-26T06:43:56Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136714611739308541",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136713824992731588",
+      "date": "2026-12-26T06:40:48Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "rule": "question",
+      "pattern": 0,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2136700672422650068",
+      "date": "2026-12-26T05:48:32Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136700672422650068",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136700390423064813",
+      "date": "2026-12-26T05:47:25Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136700390423064813",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136607024532292070",
+      "date": "2026-12-25T23:36:25Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136607024532292070",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136595292728484104",
+      "date": "2026-12-25T22:49:48Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "rule": "scheduled",
+      "pattern": 2,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2136554661037646150",
+      "date": "2026-12-25T20:08:21Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136554661037646150",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136547424890200433",
+      "date": "2026-12-25T19:39:35Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "rule": "scheduled",
+      "pattern": 2,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2136546872844271733",
+      "date": "2026-12-25T19:37:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136546872844271733",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136546208084885541",
+      "date": "2026-12-25T19:34:45Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136546208084885541",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2136217819234935272",
+      "date": "2026-12-24T21:49:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2136217819234935272",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135894450614550969",
+      "date": "2026-12-24T00:24:54Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "rule": "excluded",
+      "pattern": 1,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135885764068323510",
+      "date": "2026-12-23T23:50:23Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135885764068323510",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135873593020199358",
+      "date": "2026-12-23T23:02:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135873593020199358",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135870320909381660",
+      "date": "2026-12-23T22:49:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135870320909381660",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135837162646167813",
+      "date": "2026-12-23T20:37:16Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135837162646167813",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135836404206977379",
+      "date": "2026-12-23T20:34:15Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135836404206977379",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135830820015546575",
+      "date": "2026-12-23T20:12:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135830820015546575",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135615064686363040",
+      "date": "2026-12-23T05:54:43Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135615064686363040",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135613618087690659",
+      "date": "2026-12-23T05:48:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135613618087690659",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135597804961857644",
+      "date": "2026-12-23T04:46:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135597804961857644",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135597714704670741",
+      "date": "2026-12-23T04:45:47Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135597714704670741",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135459661264621631",
+      "date": "2026-12-22T19:37:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135459661264621631",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135269557887451298",
+      "date": "2026-12-22T07:01:48Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135269557887451298",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135267190563590246",
+      "date": "2026-12-22T06:52:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135267190563590246",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135266551179694191",
+      "date": "2026-12-22T06:49:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135266551179694191",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135265881873690766",
+      "date": "2026-12-22T06:47:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135265881873690766",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135264206672781354",
+      "date": "2026-12-22T06:40:32Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135264206672781354",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135262027052355874",
+      "date": "2026-12-22T06:31:53Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135262027052355874",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135244540336316427",
+      "date": "2026-12-22T05:22:23Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135244540336316427",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135244121535287785",
+      "date": "2026-12-22T05:20:44Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135244121535287785",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135243967897931967",
+      "date": "2026-12-22T05:20:07Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135243967897931967",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2135243751832363451",
+      "date": "2026-12-22T05:19:16Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2135243751832363451",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2134450744753549321",
+      "date": "2026-12-20T00:48:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2134450744753549321",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2134413765903069224",
+      "date": "2026-12-19T22:21:11Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2134162240869916889",
+      "date": "2026-12-19T05:41:43Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "rule": "scheduled",
+      "pattern": 2,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2133735828254077216",
+      "date": "2026-12-18T01:27:19Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133735828254077216",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2133642033437065443",
+      "date": "2026-12-17T19:14:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133642033437065443",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2133473420990136781",
+      "date": "2026-12-17T08:04:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133473420990136781",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2133468245072163001",
+      "date": "2026-12-17T07:44:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133468245072163001",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2133468075425227139",
+      "date": "2026-12-17T07:43:21Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133468075425227139",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2133467480266011127",
+      "date": "2026-12-17T07:40:59Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133467480266011127",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2133466801183076782",
+      "date": "2026-12-17T07:38:17Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133466801183076782",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2133437198343274887",
+      "date": "2026-12-17T05:40:40Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133437198343274887",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2133345435494523380",
+      "date": "2026-12-16T23:36:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133345435494523380",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2133034930909409477",
+      "date": "2026-12-16T03:02:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2133034930909409477",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132943667291984182",
+      "date": "2026-12-15T20:59:33Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132943667291984182",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132943121143239029",
+      "date": "2026-12-15T20:57:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132943121143239029",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132860519732462030",
+      "date": "2026-12-15T15:29:09Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132860519732462030",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2132596901283504283",
+      "date": "2026-12-14T22:01:37Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132596901283504283",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132596687625691515",
+      "date": "2026-12-14T22:00:46Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132596687625691515",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132596609179623500",
+      "date": "2026-12-14T22:00:28Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132596609179623500",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132592848302477620",
+      "date": "2026-12-14T21:45:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132592848302477620",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132580017188319690",
+      "date": "2026-12-14T20:54:32Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132580017188319690",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132579380165849579",
+      "date": "2026-12-14T20:52:00Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132579380165849579",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132578560808534415",
+      "date": "2026-12-14T20:48:44Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132578560808534415",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132577238361264469",
+      "date": "2026-12-14T20:43:29Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132577238361264469",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132558049995010532",
+      "date": "2026-12-14T19:27:14Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132558049995010532",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132557741764010469",
+      "date": "2026-12-14T19:26:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132557741764010469",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132557034906361913",
+      "date": "2026-12-14T19:23:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132557034906361913",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132542840286879982",
+      "date": "2026-12-14T18:26:48Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132542840286879982",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132541970656772548",
+      "date": "2026-12-14T18:23:21Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132541970656772548",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132540349994438860",
+      "date": "2026-12-14T18:16:54Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132540349994438860",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132383076655477167",
+      "date": "2026-12-14T07:51:57Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132383076655477167",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132375249044042232",
+      "date": "2026-12-14T07:20:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132375249044042232",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132339597275463889",
+      "date": "2026-12-14T04:59:11Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132339597275463889",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132339476580172101",
+      "date": "2026-12-14T04:58:42Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132339476580172101",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132338270067716576",
+      "date": "2026-12-14T04:53:55Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132338270067716576",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132328102026199477",
+      "date": "2026-12-14T04:13:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132328102026199477",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2132327938427425201",
+      "date": "2026-12-14T04:12:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132327938427425201",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132299722757165320",
+      "date": "2026-12-14T02:20:44Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132299722757165320",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132270030339580035",
+      "date": "2026-12-14T00:22:45Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132270030339580035",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132242249937494486",
+      "date": "2026-12-13T22:32:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132242249937494486",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132239810144477510",
+      "date": "2026-12-13T22:22:40Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132239810144477510",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132238759802675613",
+      "date": "2026-12-13T22:18:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132238759802675613",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132237310758633485",
+      "date": "2026-12-13T22:12:44Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132237310758633485",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2132228983186162023",
+      "date": "2026-12-13T21:39:39Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132228983186162023",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132228712339001574",
+      "date": "2026-12-13T21:38:34Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132228712339001574",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2132228425872199909",
+      "date": "2026-12-13T21:37:26Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132228425872199909",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132228353155649680",
+      "date": "2026-12-13T21:37:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132228353155649680",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2132177882277662828",
+      "date": "2026-12-13T18:16:35Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2132177882277662828",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2131982894872789205",
+      "date": "2026-12-13T05:21:47Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131982894872789205",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131981965352116608",
+      "date": "2026-12-13T05:18:05Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131981965352116608",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2131976928626381096",
+      "date": "2026-12-13T04:58:04Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131976928626381096",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131944016975696273",
+      "date": "2026-12-13T02:47:17Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131944016975696273",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131894742476890201",
+      "date": "2026-12-12T23:31:29Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131894742476890201",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131869234397696476",
+      "date": "2026-12-12T21:50:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131869234397696476",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131858253449744552",
+      "date": "2026-12-12T21:06:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131858253449744552",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131857045674680493",
+      "date": "2026-12-12T21:01:42Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131857045674680493",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131855528116842838",
+      "date": "2026-12-12T20:55:40Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131855528116842838",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131854610096943282",
+      "date": "2026-12-12T20:52:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131854610096943282",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131853803913961561",
+      "date": "2026-12-12T20:48:49Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131853803913961561",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131853394289799317",
+      "date": "2026-12-12T20:47:11Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131853394289799317",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131853249791828287",
+      "date": "2026-12-12T20:46:37Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131853249791828287",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131850404975788448",
+      "date": "2026-12-12T20:35:19Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131850404975788448",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2131845506997629286",
+      "date": "2026-12-12T20:15:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131845506997629286",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131814510151516209",
+      "date": "2026-12-12T18:12:41Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131814510151516209",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131669589620891663",
+      "date": "2026-12-12T08:36:49Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131669589620891663",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131634402371518654",
+      "date": "2026-12-12T06:17:00Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131634402371518654",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131633993280053410",
+      "date": "2026-12-12T06:15:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131633993280053410",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131631435949961222",
+      "date": "2026-12-12T06:05:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131631435949961222",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131605063332397160",
+      "date": "2026-12-12T04:20:25Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131605063332397160",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131604665330745766",
+      "date": "2026-12-12T04:18:50Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131604665330745766",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131602423676641488",
+      "date": "2026-12-12T04:09:55Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "rule": "completed",
+      "pattern": 2,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2131577990144569588",
+      "date": "2026-12-12T02:32:50Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131577990144569588",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131575519003165157",
+      "date": "2026-12-12T02:23:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131575519003165157",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131549443787001867",
+      "date": "2026-12-12T00:39:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131549443787001867",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131549316649214340",
+      "date": "2026-12-12T00:38:54Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131549316649214340",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131545206873030812",
+      "date": "2026-12-12T00:22:34Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131545206873030812",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131498097675243777",
+      "date": "2026-12-11T21:15:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131498097675243777",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2131497679494726013",
+      "date": "2026-12-11T21:13:42Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131497679494726013",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131497046062571568",
+      "date": "2026-12-11T21:11:11Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131497046062571568",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131494304573215049",
+      "date": "2026-12-11T21:00:18Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "rule": "scheduled",
+      "pattern": 2,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2131492392696250471",
+      "date": "2026-12-11T20:52:42Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131492392696250471",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131491903376175315",
+      "date": "2026-12-11T20:50:45Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131491903376175315",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131491465356619941",
+      "date": "2026-12-11T20:49:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131491465356619941",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131473806346813510",
+      "date": "2026-12-11T19:38:50Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131473806346813510",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2131467464085262744",
+      "date": "2026-12-11T19:13:38Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131467464085262744",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2131157105940038072",
+      "date": "2026-12-10T22:40:23Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131157105940038072",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2131156698006159392",
+      "date": "2026-12-10T22:38:46Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2131156698006159392",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2130890565025968208",
+      "date": "2026-12-10T05:01:15Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2130890565025968208",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2130209164953841732",
+      "date": "2026-12-08T07:53:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2130209164953841732",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2130208982250008624",
+      "date": "2026-12-08T07:52:53Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2130208982250008624",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2129481549313970616",
+      "date": "2026-12-06T07:42:19Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2129481549313970616",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2129475413533655211",
+      "date": "2026-12-06T07:17:56Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2129475413533655211",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2129471951475544275",
+      "date": "2026-12-06T07:04:11Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2129471951475544275",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2129471889466957865",
+      "date": "2026-12-06T07:03:56Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2129471889466957865",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2129127328727101543",
+      "date": "2026-12-05T08:14:47Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2129127328727101543",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2129126998606024901",
+      "date": "2026-12-05T08:13:28Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2129126998606024901",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128746424276001085",
+      "date": "2026-12-04T07:01:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128746424276001085",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128719107432559029",
+      "date": "2026-12-04T05:12:39Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128719107432559029",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128718792188703039",
+      "date": "2026-12-04T05:11:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128718792188703039",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128684220033929593",
+      "date": "2026-12-04T02:54:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128684220033929593",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128395632465576043",
+      "date": "2026-12-03T07:47:17Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "rule": "completed",
+      "pattern": 2,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2128319517700841793",
+      "date": "2026-12-03T02:44:49Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128319517700841793",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128316342713385357",
+      "date": "2026-12-03T02:32:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128316342713385357",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128238343527989714",
+      "date": "2026-12-02T21:22:16Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128238343527989714",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128186557094097294",
+      "date": "2026-12-02T17:56:29Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128186557094097294",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128180097371021400",
+      "date": "2026-12-02T17:30:49Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128180097371021400",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2128179727626359204",
+      "date": "2026-12-02T17:29:21Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128179727626359204",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2128040464645542323",
+      "date": "2026-12-02T08:15:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2128040464645542323",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127989535388917983",
+      "date": "2026-12-02T04:53:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127989535388917983",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127987172976529572",
+      "date": "2026-12-02T04:44:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "rule": "scheduled",
+      "pattern": 3,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2127981425240797284",
+      "date": "2026-12-02T04:21:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127981425240797284",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127979299307430090",
+      "date": "2026-12-02T04:12:55Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127979299307430090",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127649979397525698",
+      "date": "2026-12-01T06:24:19Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127649979397525698",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127649353124954552",
+      "date": "2026-12-01T06:21:50Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127649353124954552",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127649228642279840",
+      "date": "2026-12-01T06:21:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127649228642279840",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127647342405054646",
+      "date": "2026-12-01T06:13:50Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "rule": "scheduled",
+      "pattern": 2,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2127632122823549130",
+      "date": "2026-12-01T05:13:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127632122823549130",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127631648766488900",
+      "date": "2026-12-01T05:11:29Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127631648766488900",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127631427714113678",
+      "date": "2026-12-01T05:10:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127631427714113678",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127631076126507144",
+      "date": "2026-12-01T05:09:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127631076126507144",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2127630384460668973",
+      "date": "2026-12-01T05:06:27Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2127630384460668973",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2125853628250599730",
+      "date": "2026-11-26T07:26:16Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125853628250599730",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2125784147889393806",
+      "date": "2026-11-26T02:50:10Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125784147889393806",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2125678401541583217",
+      "date": "2026-11-25T19:49:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125678401541583217",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2125678021848019454",
+      "date": "2026-11-25T19:48:28Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125678021848019454",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2125494608826372329",
+      "date": "2026-11-25T07:39:39Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125494608826372329",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2125388306842255694",
+      "date": "2026-11-25T00:37:14Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125388306842255694",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2125387147633189101",
+      "date": "2026-11-25T00:32:38Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125387147633189101",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2125353693474365742",
+      "date": "2026-11-24T22:19:42Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125353693474365742",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2125299248782778588",
+      "date": "2026-11-24T18:43:21Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125299248782778588",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2125284868414394550",
+      "date": "2026-11-24T17:46:13Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125284868414394550",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2125141302501417232",
+      "date": "2026-11-24T08:15:44Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125141302501417232",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2125027477877887231",
+      "date": "2026-11-24T00:43:26Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2125027477877887231",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2124998553856844186",
+      "date": "2026-11-23T22:48:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2124998553856844186",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2124923142762361133",
+      "date": "2026-11-23T17:48:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2124923142762361133",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2124923055072043052",
+      "date": "2026-11-23T17:48:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2124923055072043052",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2124922412219486443",
+      "date": "2026-11-23T17:45:56Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2124922412219486443",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2124322968499282388",
+      "date": "2026-11-22T02:03:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2124322968499282388",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2124277855131664869",
+      "date": "2026-11-21T23:04:42Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2124277855131664869",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123998117561532424",
+      "date": "2026-11-21T04:33:07Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123998117561532424",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123997735326232775",
+      "date": "2026-11-21T04:31:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123997735326232775",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123901067272618336",
+      "date": "2026-11-20T22:07:29Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123901067272618336",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123867163345961285",
+      "date": "2026-11-20T19:52:45Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123867163345961285",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123864112694509995",
+      "date": "2026-11-20T19:40:38Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123864112694509995",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123861214644347122",
+      "date": "2026-11-20T19:29:07Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123861214644347122",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123859787079426435",
+      "date": "2026-11-20T19:23:27Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123859787079426435",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123693044465906132",
+      "date": "2026-11-20T08:20:52Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123693044465906132",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123626421138702627",
+      "date": "2026-11-20T03:56:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123626421138702627",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123626048185336175",
+      "date": "2026-11-20T03:54:39Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123626048185336175",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123621880636883137",
+      "date": "2026-11-20T03:38:05Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123621880636883137",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123612889416339762",
+      "date": "2026-11-20T03:02:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123612889416339762",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123612433923051976",
+      "date": "2026-11-20T03:00:33Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123612433923051976",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123557171321561133",
+      "date": "2026-11-19T23:20:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123557171321561133",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123556256392847657",
+      "date": "2026-11-19T23:17:19Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123556256392847657",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123527849403674729",
+      "date": "2026-11-19T21:24:27Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123527849403674729",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123527632700747862",
+      "date": "2026-11-19T21:23:35Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123527632700747862",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123505661741084830",
+      "date": "2026-11-19T19:56:17Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123505661741084830",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123505331531882923",
+      "date": "2026-11-19T19:54:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123505331531882923",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123498899298210201",
+      "date": "2026-11-19T19:29:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123498899298210201",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123179276199735535",
+      "date": "2026-11-18T22:19:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123179276199735535",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123175166519992652",
+      "date": "2026-11-18T22:03:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123175166519992652",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123151267002503570",
+      "date": "2026-11-18T20:28:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123151267002503570",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123150581321883811",
+      "date": "2026-11-18T20:25:19Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123150581321883811",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123113107048501273",
+      "date": "2026-11-18T17:56:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123113107048501273",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123112903809318994",
+      "date": "2026-11-18T17:55:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123112903809318994",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2123112623294320913",
+      "date": "2026-11-18T17:54:29Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2123112623294320913",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122954129094111394",
+      "date": "2026-11-18T07:24:41Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122954129094111394",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122953953851879880",
+      "date": "2026-11-18T07:23:59Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122953953851879880",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122953161921196052",
+      "date": "2026-11-18T07:20:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122953161921196052",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122952910137135379",
+      "date": "2026-11-18T07:19:50Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122952910137135379",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122950072623350250",
+      "date": "2026-11-18T07:08:34Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122950072623350250",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122949739708809619",
+      "date": "2026-11-18T07:07:15Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122949739708809619",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122938155225752015",
+      "date": "2026-11-18T06:21:13Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122938155225752015",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122929829863735594",
+      "date": "2026-11-18T05:48:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122929829863735594",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122929634916679820",
+      "date": "2026-11-18T05:47:21Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122929634916679820",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122928699838492690",
+      "date": "2026-11-18T05:43:38Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122928699838492690",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2122534533216268747",
+      "date": "2026-11-17T03:37:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2122534533216268747",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2121845965997101118",
+      "date": "2026-11-15T06:01:14Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2121845965997101118",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2121134582527594929",
+      "date": "2026-11-13T06:54:27Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2121134582527594929",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2121132369696747608",
+      "date": "2026-11-13T06:45:40Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2121132369696747608",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2121132035653894561",
+      "date": "2026-11-13T06:44:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2121132035653894561",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2121062974161092792",
+      "date": "2026-11-13T02:09:55Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2121062974161092792",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2121036562058400200",
+      "date": "2026-11-13T00:24:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2121036562058400200",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2120999993079451919",
+      "date": "2026-11-12T21:59:39Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120999993079451919",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2120621485442339277",
+      "date": "2026-11-11T20:55:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120621485442339277",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2120411235716063700",
+      "date": "2026-11-11T07:00:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120411235716063700",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2120410480204525936",
+      "date": "2026-11-11T06:57:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120410480204525936",
+      "rule": "excluded",
+      "pattern": 0,
+      "archive_tag": "hint"
+    },
+    {
+      "id": "2120410006273380750",
+      "date": "2026-11-11T06:55:15Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120410006273380750",
+      "rule": "excluded",
+      "pattern": 0,
+      "archive_tag": "hint"
+    },
+    {
+      "id": "2120304649807020238",
+      "date": "2026-11-10T23:56:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120304649807020238",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2120267636516995218",
+      "date": "2026-11-10T21:29:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120267636516995218",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2120267268517249036",
+      "date": "2026-11-10T21:28:04Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120267268517249036",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2120266880963473789",
+      "date": "2026-11-10T21:26:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120266880963473789",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2120021043876106429",
+      "date": "2026-11-10T05:09:39Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120021043876106429",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2120018604691521609",
+      "date": "2026-11-10T04:59:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2120018604691521609",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119611877810639072",
+      "date": "2026-11-09T02:03:46Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119611877810639072",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119532403593191733",
+      "date": "2026-11-08T20:47:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119532403593191733",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119528988033073501",
+      "date": "2026-11-08T20:34:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119528988033073501",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119309070658318698",
+      "date": "2026-11-08T06:00:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119309070658318698",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119305379100450928",
+      "date": "2026-11-08T05:45:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119305379100450928",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119305294291612140",
+      "date": "2026-11-08T05:45:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119305294291612140",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2119304841873023158",
+      "date": "2026-11-08T05:43:43Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119304841873023158",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119304055126425939",
+      "date": "2026-11-08T05:40:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119304055126425939",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119303444683255991",
+      "date": "2026-11-08T05:38:10Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119303444683255991",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119294044480401585",
+      "date": "2026-11-08T05:00:49Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119294044480401585",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119293235353006321",
+      "date": "2026-11-08T04:57:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119293235353006321",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119211022410228094",
+      "date": "2026-11-07T23:30:55Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119211022410228094",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119161246872429013",
+      "date": "2026-11-07T20:13:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119161246872429013",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119160727164604874",
+      "date": "2026-11-07T20:11:04Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119160727164604874",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2119113983118672370",
+      "date": "2026-11-07T17:05:19Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2119113983118672370",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118953661820977315",
+      "date": "2026-11-07T06:28:15Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118953661820977315",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118953500432650621",
+      "date": "2026-11-07T06:27:37Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118953500432650621",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118953362725159104",
+      "date": "2026-11-07T06:27:04Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118953362725159104",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118953187344560319",
+      "date": "2026-11-07T06:26:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118953187344560319",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118952992644960524",
+      "date": "2026-11-07T06:25:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118952992644960524",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118944211169063121",
+      "date": "2026-11-07T05:50:42Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118944211169063121",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118943165092970764",
+      "date": "2026-11-07T05:46:33Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118943165092970764",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118939076791546000",
+      "date": "2026-11-07T05:30:18Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118939076791546000",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118938956301779171",
+      "date": "2026-11-07T05:29:49Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118938956301779171",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118938498157957326",
+      "date": "2026-11-07T05:28:00Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118938498157957326",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118927736031047850",
+      "date": "2026-11-07T04:45:14Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118927736031047850",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118874107341389982",
+      "date": "2026-11-07T01:12:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118874107341389982",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118871902366441879",
+      "date": "2026-11-07T01:03:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118871902366441879",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118802895604994463",
+      "date": "2026-11-06T20:29:10Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118802895604994463",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2118802796749508830",
+      "date": "2026-11-06T20:28:46Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118802796749508830",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118574897542922697",
+      "date": "2026-11-06T05:23:11Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118574897542922697",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118572184679710964",
+      "date": "2026-11-06T05:12:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118572184679710964",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118569868278796680",
+      "date": "2026-11-06T05:03:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118569868278796680",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118569441860723112",
+      "date": "2026-11-06T05:01:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118569441860723112",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118569235953893573",
+      "date": "2026-11-06T05:00:41Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118569235953893573",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118567894309306654",
+      "date": "2026-11-06T04:55:21Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118567894309306654",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118567451596300778",
+      "date": "2026-11-06T04:53:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118567451596300778",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118473288368406582",
+      "date": "2026-11-05T22:39:25Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118473288368406582",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118470016127598724",
+      "date": "2026-11-05T22:26:25Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118470016127598724",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118469869423526046",
+      "date": "2026-11-05T22:25:50Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118469869423526046",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118469621011677521",
+      "date": "2026-11-05T22:24:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118469621011677521",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118444105969926407",
+      "date": "2026-11-05T20:43:28Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118444105969926407",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118443570298568886",
+      "date": "2026-11-05T20:41:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118443570298568886",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118402103907655903",
+      "date": "2026-11-05T17:56:34Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118402103907655903",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2118401691032973416",
+      "date": "2026-11-05T17:54:55Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118401691032973416",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118376946652557613",
+      "date": "2026-11-05T16:16:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118376946652557613",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118255144836161582",
+      "date": "2026-11-05T08:12:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118255144836161582",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118254289894445278",
+      "date": "2026-11-05T08:09:12Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118254289894445278",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118253609272177047",
+      "date": "2026-11-05T08:06:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118253609272177047",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118252192536973501",
+      "date": "2026-11-05T08:00:52Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118252192536973501",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118251848297783385",
+      "date": "2026-11-05T07:59:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118251848297783385",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118250631165300747",
+      "date": "2026-11-05T07:54:40Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118250631165300747",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118250462092914736",
+      "date": "2026-11-05T07:54:00Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118250462092914736",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118249806875533399",
+      "date": "2026-11-05T07:51:23Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118249806875533399",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118248900381536740",
+      "date": "2026-11-05T07:47:47Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118248900381536740",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118165504955494695",
+      "date": "2026-11-05T02:16:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118165504955494695",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118147545931374976",
+      "date": "2026-11-05T01:05:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118147545931374976",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118147091155529874",
+      "date": "2026-11-05T01:03:14Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118147091155529874",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118147019030335666",
+      "date": "2026-11-05T01:02:57Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118147019030335666",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118146834325733453",
+      "date": "2026-11-05T01:02:13Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118146834325733453",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118146794362405231",
+      "date": "2026-11-05T01:02:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118146794362405231",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2118139067636568305",
+      "date": "2026-11-05T00:31:21Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118139067636568305",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118138764161913278",
+      "date": "2026-11-05T00:30:09Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118138764161913278",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118138648214585591",
+      "date": "2026-11-05T00:29:41Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118138648214585591",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118024737070957009",
+      "date": "2026-11-04T16:57:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118024737070957009",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118024484594803084",
+      "date": "2026-11-04T16:56:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118024484594803084",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2118024169762029594",
+      "date": "2026-11-04T16:54:47Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2118024169762029594",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117889346426823037",
+      "date": "2026-11-04T07:59:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117889346426823037",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117888828874936679",
+      "date": "2026-11-04T07:56:59Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117888828874936679",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117888243119304945",
+      "date": "2026-11-04T07:54:40Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117888243119304945",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117884611640668212",
+      "date": "2026-11-04T07:40:14Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117884611640668212",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117884085385429502",
+      "date": "2026-11-04T07:38:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117884085385429502",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117868812657971442",
+      "date": "2026-11-04T06:37:27Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117868812657971442",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117865198040355067",
+      "date": "2026-11-04T06:23:05Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117865198040355067",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117746467058405665",
+      "date": "2026-11-03T22:31:18Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117746467058405665",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "hint"
+    },
+    {
+      "id": "2117515752588853710",
+      "date": "2026-11-03T07:14:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117515752588853710",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117506709417795626",
+      "date": "2026-11-03T06:38:35Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117506709417795626",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117489367417803042",
+      "date": "2026-11-03T05:29:40Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117489367417803042",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117412956950638872",
+      "date": "2026-11-03T00:26:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117412956950638872",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117364233210151160",
+      "date": "2026-11-02T21:12:26Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117364233210151160",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117283355427495983",
+      "date": "2026-11-02T15:51:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117283355427495983",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2117283124833055196",
+      "date": "2026-11-02T15:50:08Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117283124833055196",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2117151862705230048",
+      "date": "2026-11-02T07:08:33Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117151862705230048",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117151734506397716",
+      "date": "2026-11-02T07:08:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117151734506397716",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2117035794678546764",
+      "date": "2026-11-01T23:27:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117035794678546764",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2117035666332954818",
+      "date": "2026-11-01T23:26:50Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2117035666332954818",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116942192497533418",
+      "date": "2026-11-01T17:15:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116942192497533418",
+      "rule": "excluded",
+      "pattern": 0,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116936205623611781",
+      "date": "2026-11-01T16:51:36Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116936205623611781",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116936031866077423",
+      "date": "2026-11-01T16:50:55Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116936031866077423",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116935821534380166",
+      "date": "2026-11-01T16:50:05Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116935821534380166",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116935650511585696",
+      "date": "2026-11-01T16:49:24Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116935650511585696",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116935471976919340",
+      "date": "2026-11-01T16:48:41Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116935471976919340",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116692827459747906",
+      "date": "2026-11-01T00:44:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116692827459747906",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116692730877522349",
+      "date": "2026-11-01T00:44:07Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116692730877522349",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116692529970311254",
+      "date": "2026-11-01T00:43:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116692529970311254",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2116408135930069347",
+      "date": "2026-10-31T05:53:15Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116408135930069347",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116405414921384099",
+      "date": "2026-10-31T05:42:26Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116405414921384099",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2116346061317140873",
+      "date": "2026-10-31T01:46:35Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116346061317140873",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116256600436641887",
+      "date": "2026-10-30T19:51:06Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116256600436641887",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116072117540417651",
+      "date": "2026-10-30T07:38:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116072117540417651",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116046569963421719",
+      "date": "2026-10-30T05:56:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116046569963421719",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116045727642366367",
+      "date": "2026-10-30T05:53:10Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116045727642366367",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2116044153515815186",
+      "date": "2026-10-30T05:46:55Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2116044153515815186",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115974268936712436",
+      "date": "2026-10-30T01:09:13Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115974268936712436",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115890336107233347",
+      "date": "2026-10-29T19:35:42Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115890336107233347",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115851811576053881",
+      "date": "2026-10-29T17:02:37Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115851811576053881",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115851621137784832",
+      "date": "2026-10-29T17:01:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115851621137784832",
+      "rule": "excluded",
+      "pattern": 0,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115850175868727621",
+      "date": "2026-10-29T16:56:07Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115850175868727621",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2115847364670030218",
+      "date": "2026-10-29T16:44:56Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115847364670030218",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115847315173069025",
+      "date": "2026-10-29T16:44:45Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115847315173069025",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115649073302904875",
+      "date": "2026-10-29T03:37:00Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115649073302904875",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115648938149818370",
+      "date": "2026-10-29T03:36:28Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115648938149818370",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115648685069742441",
+      "date": "2026-10-29T03:35:28Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115648685069742441",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115622002581188681",
+      "date": "2026-10-29T01:49:26Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115622002581188681",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115588390414581916",
+      "date": "2026-10-28T23:35:52Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115588390414581916",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115473280677363810",
+      "date": "2026-10-28T15:58:28Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115473280677363810",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115473170279080149",
+      "date": "2026-10-28T15:58:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115473170279080149",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115330127886463244",
+      "date": "2026-10-28T06:29:38Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115330127886463244",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2115329600897319076",
+      "date": "2026-10-28T06:27:32Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115329600897319076",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115299029294920189",
+      "date": "2026-10-28T04:26:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115299029294920189",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115297093879472332",
+      "date": "2026-10-28T04:18:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115297093879472332",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115290318652444729",
+      "date": "2026-10-28T03:51:26Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115290318652444729",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115290111147712544",
+      "date": "2026-10-28T03:50:37Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115290111147712544",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115289940233961584",
+      "date": "2026-10-28T03:49:56Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115289940233961584",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115273253711409208",
+      "date": "2026-10-28T02:43:38Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115273253711409208",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2115273064481218829",
+      "date": "2026-10-28T02:42:53Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2115273064481218829",
+      "rule": "scheduled",
+      "pattern": 3,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2115272201922572627",
+      "date": "2026-10-28T02:39:27Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115272201922572627",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2115148258372964831",
+      "date": "2026-10-27T18:26:57Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2115148258372964831",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114922374978277786",
+      "date": "2026-10-27T03:29:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114922374978277786",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114839845604667840",
+      "date": "2026-10-26T22:01:25Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114839845604667840",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114800277677092936",
+      "date": "2026-10-26T19:24:11Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114800277677092936",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2114599388454481930",
+      "date": "2026-10-26T06:05:56Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114599388454481930",
+      "rule": "context",
+      "pattern": 1,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114598675930296518",
+      "date": "2026-10-26T06:03:06Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114598675930296518",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114598609245126731",
+      "date": "2026-10-26T06:02:50Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114598609245126731",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114595002210783279",
+      "date": "2026-10-26T05:48:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114595002210783279",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114588845874491691",
+      "date": "2026-10-26T05:24:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114588845874491691",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114588174249071102",
+      "date": "2026-10-26T05:21:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114588174249071102",
+      "rule": "scheduled",
+      "pattern": 3,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2114435873857028129",
+      "date": "2026-10-25T19:16:11Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114435873857028129",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114435715605885396",
+      "date": "2026-10-25T19:15:33Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114435715605885396",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114365873049993364",
+      "date": "2026-10-25T14:38:01Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114365873049993364",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114237441250828563",
+      "date": "2026-10-25T06:07:41Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114237441250828563",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114237083652882932",
+      "date": "2026-10-25T06:06:16Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114237083652882932",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2114228445043691592",
+      "date": "2026-10-25T05:31:56Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114228445043691592",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114228044072403055",
+      "date": "2026-10-25T05:30:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114228044072403055",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114200291319124163",
+      "date": "2026-10-25T03:40:04Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114200291319124163",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2114200152701575656",
+      "date": "2026-10-25T03:39:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114200152701575656",
+      "rule": "scheduled",
+      "pattern": 5,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2114199013176303641",
+      "date": "2026-10-25T03:34:59Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114199013176303641",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114125878804545940",
+      "date": "2026-10-24T22:44:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114125878804545940",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114125293124542632",
+      "date": "2026-10-24T22:42:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114125293124542632",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114086171907428846",
+      "date": "2026-10-24T20:06:35Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114086171907428846",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114074885622501706",
+      "date": "2026-10-24T19:21:45Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114074885622501706",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114074317759938918",
+      "date": "2026-10-24T19:19:29Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114074317759938918",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114037527598576003",
+      "date": "2026-10-24T16:53:18Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114037527598576003",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2114030784625647855",
+      "date": "2026-10-24T16:26:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2114030784625647855",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2113838156193894447",
+      "date": "2026-10-24T03:41:04Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2113838156193894447",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2113771215433392478",
+      "date": "2026-10-23T23:15:04Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2113771215433392478",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2113770862860222611",
+      "date": "2026-10-23T23:13:40Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2113770862860222611",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2113770573994299544",
+      "date": "2026-10-23T23:12:31Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2113770573994299544",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2113492502355562875",
+      "date": "2026-10-23T04:47:34Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2113492502355562875",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2113492187770175603",
+      "date": "2026-10-23T04:46:19Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2113492187770175603",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2113404560853397516",
+      "date": "2026-10-22T22:58:07Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2113404560853397516",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2113162277688070445",
+      "date": "2026-10-22T17:10:01Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2113162277688070445",
+      "rule": "scheduled",
+      "pattern": 5,
+      "archive_tag": "unclear"
+    },
+    {
+      "id": "2113163458867032238",
+      "date": "2026-10-22T07:00:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2113163458867032238",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2113162413008884099",
+      "date": "2026-10-22T06:55:54Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2113162413008884099",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2113029854417600834",
+      "date": "2026-10-21T22:09:10Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2113029854417600834",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2113029655095836957",
+      "date": "2026-10-21T22:08:22Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2113029655095836957",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2113009945134379213",
+      "date": "2026-10-21T20:50:03Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2113009945134379213",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2112992042465009736",
+      "date": "2026-10-21T19:38:55Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2112992042465009736",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2112906496736641416",
+      "date": "2026-10-21T13:58:59Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2112906496736641416",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2112798407928713717",
+      "date": "2026-10-21T06:49:29Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2112798407928713717",
+      "rule": "excluded",
+      "pattern": 0,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2112712984644784534",
+      "date": "2026-10-21T01:10:02Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2112712984644784534",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2112592264686149749",
+      "date": "2026-10-20T17:10:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2112592264686149749",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2112432076767289678",
+      "date": "2026-10-20T06:33:48Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2112432076767289678",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2112268918681485431",
+      "date": "2026-10-19T19:45:28Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2112268918681485431",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2112034063934742720",
+      "date": "2026-10-19T04:12:15Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2112034063934742720",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2111990254408434095",
+      "date": "2026-10-19T01:18:10Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2111990254408434095",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2111918768733753664",
+      "date": "2026-10-18T20:34:06Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2111918768733753664",
+      "rule": "excluded",
+      "pattern": 0,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2111918635849801739",
+      "date": "2026-10-18T20:33:34Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2111918635849801739",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2111583927156760690",
+      "date": "2026-10-17T22:23:34Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2111583927156760690",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2111566005684289735",
+      "date": "2026-10-17T21:12:21Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2111566005684289735",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2111492738025959922",
+      "date": "2026-10-17T20:41:01Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2111492738025959922",
+      "rule": "scheduled",
+      "pattern": 4,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2111492673890824348",
+      "date": "2026-10-17T16:20:57Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2111492673890824348",
+      "rule": "scheduled",
+      "pattern": 5,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2111244596131111253",
+      "date": "2026-10-16T23:55:11Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2111244596131111253",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2110951585983631505",
+      "date": "2026-10-16T04:30:52Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110951585983631505",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2110750421367287996",
+      "date": "2026-10-15T15:11:30Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110750421367287996",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2110624335463584028",
+      "date": "2026-10-15T06:50:29Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110624335463584028",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2110618732666257557",
+      "date": "2026-10-15T06:28:13Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110618732666257557",
+      "rule": "context",
+      "pattern": 0,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2110618507276886392",
+      "date": "2026-10-15T06:27:20Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110618507276886392",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2110595554036400151",
+      "date": "2026-10-15T06:13:01Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2110595554036400151",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2110612268962779352",
+      "date": "2026-10-15T06:02:32Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110612268962779352",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2110595987542868381",
+      "date": "2026-10-15T04:57:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110595987542868381",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2110595484180214059",
+      "date": "2026-10-15T04:55:51Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110595484180214059",
+      "rule": "scheduled",
+      "pattern": 5,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2110591392691159317",
+      "date": "2026-10-15T04:39:35Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110591392691159317",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2110589470911418414",
+      "date": "2026-10-15T04:31:57Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110589470911418414",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2110188326422819047",
+      "date": "2026-10-14T01:57:57Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110188326422819047",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2110167061632819447",
+      "date": "2026-10-14T00:33:27Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110167061632819447",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2110152344029778279",
+      "date": "2026-10-13T23:34:58Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2110152344029778279",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2109892247580000595",
+      "date": "2026-10-13T06:21:26Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2109892247580000595",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "hint"
+    },
+    {
+      "id": "2109873307722121591",
+      "date": "2026-10-13T05:06:10Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109873307722121591",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2109873287853707513",
+      "date": "2026-10-13T05:06:06Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109873287853707513",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "hint"
+    },
+    {
+      "id": "2109812360596865224",
+      "date": "2026-10-13T05:03:51Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109812360596865224",
+      "rule": "scheduled",
+      "pattern": 4,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2109812216212099456",
+      "date": "2026-10-13T01:03:25Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109812216212099456",
+      "rule": "scheduled",
+      "pattern": 5,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2109439315570999598",
+      "date": "2026-10-12T00:21:38Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109439315570999598",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2109438305188327838",
+      "date": "2026-10-12T00:17:38Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109438305188327838",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2109430894604026039",
+      "date": "2026-10-11T23:48:11Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109430894604026039",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2109430343346581527",
+      "date": "2026-10-11T23:45:59Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2109430343346581527",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2109152716954222849",
+      "date": "2026-10-11T05:22:48Z",
+      "source": "agent_direct_view",
+      "url": "https://x.com/thsottiaux/status/2109152716954222849",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2109132167112782291",
+      "date": "2026-10-11T04:01:09Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109132167112782291",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2109045392684032299",
+      "date": "2026-10-11T03:57:51Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109045392684032299",
+      "rule": "scheduled",
+      "pattern": 2,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2109090080497508356",
+      "date": "2026-10-11T01:13:54Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109090080497508356",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "hint"
+    },
+    {
+      "id": "2109045220411351517",
+      "date": "2026-10-10T22:15:39Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2109045220411351517",
+      "rule": "scheduled",
+      "pattern": 5,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2108778939057664357",
+      "date": "2026-10-10T04:37:32Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2108778939057664357",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2108645667451318747",
+      "date": "2026-10-09T19:47:58Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2108645667451318747",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2108040921044639779",
+      "date": "2026-10-08T03:44:55Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2108040921044639779",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107913738791596286",
+      "date": "2026-10-07T19:19:33Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107913738791596286",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107913674593644711",
+      "date": "2026-10-07T19:19:17Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107913674593644711",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2107676653895967106",
+      "date": "2026-10-07T03:37:27Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107676653895967106",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107676261099426030",
+      "date": "2026-10-07T03:35:54Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107676261099426030",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107676072871600470",
+      "date": "2026-10-07T03:35:09Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107676072871600470",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2107592473048715573",
+      "date": "2026-10-06T22:02:57Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107592473048715573",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107592271952748814",
+      "date": "2026-10-06T22:02:09Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107592271952748814",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107587334661378382",
+      "date": "2026-10-06T21:42:32Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107587334661378382",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107586622766366739",
+      "date": "2026-10-06T21:39:42Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107586622766366739",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107579151322591412",
+      "date": "2026-10-06T21:10:01Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107579151322591412",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107578625419866469",
+      "date": "2026-10-06T21:07:55Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107578625419866469",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2107577536779870210",
+      "date": "2026-10-06T21:03:36Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107577536779870210",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2107575657014468879",
+      "date": "2026-10-06T20:56:08Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107575657014468879",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2107558288934216153",
+      "date": "2026-10-06T19:47:07Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107558288934216153",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107320000554123426",
+      "date": "2026-10-06T04:00:14Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107320000554123426",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107314411975381479",
+      "date": "2026-10-06T03:38:02Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107314411975381479",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107301501215613206",
+      "date": "2026-10-06T02:46:44Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107301501215613206",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2107158998495748264",
+      "date": "2026-10-05T17:20:29Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2107158998495748264",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2106967126250791091",
+      "date": "2026-10-05T04:38:03Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2106967126250791091",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2106845738814849339",
+      "date": "2026-10-04T20:35:42Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2106845738814849339",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2106845241357824205",
+      "date": "2026-10-04T20:33:43Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2106845241357824205",
+      "rule": "excluded",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2106610099720720811",
+      "date": "2026-10-04T04:59:21Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2106610099720720811",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2106609390577156384",
+      "date": "2026-10-04T04:56:32Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2106609390577156384",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2106239435461579088",
+      "date": "2026-10-03T04:26:28Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2106239435461579088",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2106233145163141249",
+      "date": "2026-10-03T04:01:28Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2106233145163141249",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2106131810921136451",
+      "date": "2026-10-02T21:18:48Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2106131810921136451",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2105863620433453166",
+      "date": "2026-10-02T03:33:06Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2105863620433453166",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2105863294267560169",
+      "date": "2026-10-02T03:31:49Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2105863294267560169",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2105843926221660585",
+      "date": "2026-10-02T02:14:51Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2105843926221660585",
+      "rule": "scheduled",
+      "pattern": 2,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2105672058269212820",
+      "date": "2026-10-01T14:51:54Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2105672058269212820",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "unclear"
+    },
+    {
+      "id": "2105464274747527543",
+      "date": "2026-10-01T01:06:15Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2105464274747527543",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2105120499177230798",
+      "date": "2026-09-30T02:20:12Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2105120499177230798",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2105120226027450685",
+      "date": "2026-09-30T02:19:07Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2105120226027450685",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2105006253986738615",
+      "date": "2026-09-29T18:46:14Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2105006253986738615",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2104991765904375896",
+      "date": "2026-09-29T17:48:40Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2104991765904375896",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2104991529416999243",
+      "date": "2026-09-29T17:47:44Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2104991529416999243",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2104981170685616361",
+      "date": "2026-09-29T17:06:34Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2104981170685616361",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2104951965184925941",
+      "date": "2026-09-29T15:10:31Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2104951965184925941",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2104838506363408740",
+      "date": "2026-09-29T07:39:40Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2104838506363408740",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2104823812042940713",
+      "date": "2026-09-29T06:41:17Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2104823812042940713",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2103911959544610829",
+      "date": "2026-09-26T18:17:54Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2103911959544610829",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2102463847714247142",
+      "date": "2026-09-22T18:23:37Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2102463847714247142",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2098685367058612394",
+      "date": "2026-09-12T08:09:17Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2098685367058612394",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2097752790177370535",
+      "date": "2026-09-09T18:23:34Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2097752790177370535",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2097043464538264003",
+      "date": "2026-09-08T01:34:00Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2097043464538264003",
+      "rule": "completed",
+      "pattern": 2,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2096035437299237298",
+      "date": "2026-09-05T00:39:25Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2096035437299237298",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2095979536043401428",
+      "date": "2026-09-04T20:57:17Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2095979536043401428",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2095651088502591861",
+      "date": "2026-09-03T23:12:09Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2095651088502591861",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2094252447271366730",
+      "date": "2026-08-31T02:34:27Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2094252447271366730",
+      "rule": "scheduled",
+      "pattern": 4,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2093801758665715784",
+      "date": "2026-08-29T20:43:34Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2093801758665715784",
+      "rule": "completed",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2093014447833116908",
+      "date": "2026-08-27T16:35:05Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2093014447833116908",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "unclear"
+    },
+    {
+      "id": "2092311059197808936",
+      "date": "2026-08-25T14:15:00Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2092311059197808936",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2091688655828246890",
+      "date": "2026-08-24T00:46:51Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2091688655828246890",
+      "rule": "completed",
+      "pattern": 2,
+      "archive_tag": "reported_completed"
+    },
+    {
+      "id": "2090964822422949999",
+      "date": "2026-08-22T00:50:36Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2090964822422949999",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2090947196107764189",
+      "date": "2026-08-21T23:40:34Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2090947196107764189",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2090766694897619318",
+      "date": "2026-08-21T11:43:19Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2090766694897619318",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2087706104814023111",
+      "date": "2026-08-13T01:01:37Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2087706104814023111",
+      "rule": "scheduled",
+      "pattern": 4,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2086972802457063486",
+      "date": "2026-08-11T00:27:44Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2086972802457063486",
+      "rule": "scheduled",
+      "pattern": 4,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2086188036493344823",
+      "date": "2026-08-08T20:29:22Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2086188036493344823",
+      "rule": "completed",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2083395449814229287",
+      "date": "2026-08-01T03:32:37Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2083395449814229287",
+      "rule": "completed",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2082317452755751098",
+      "date": "2026-07-29T04:09:02Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2082317452755751098",
+      "rule": "completed",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2081940052154933696",
+      "date": "2026-07-28T03:09:23Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2081940052154933696",
+      "rule": "completed",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2081096447718723984",
+      "date": "2026-07-25T19:17:12Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2081096447718723984",
+      "rule": "completed",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2079609157934886975",
+      "date": "2026-07-21T16:47:15Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2079609157934886975",
+      "rule": "scheduled",
+      "pattern": 4,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2078320950488297917",
+      "date": "2026-07-18T03:28:22Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2078320950488297917",
+      "rule": "completed",
+      "pattern": 3,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2077607697487188198",
+      "date": "2026-07-16T04:14:09Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2077607697487188198",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2077114635308986427",
+      "date": "2026-07-14T19:34:54Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2077114635308986427",
+      "rule": "announced",
+      "pattern": 1,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2076735790567338203",
+      "date": "2026-07-13T18:29:31Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2076735790567338203",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2076418567143408112",
+      "date": "2026-07-12T21:28:59Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2076418567143408112",
+      "rule": "banked",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2075820987833274448",
+      "date": "2026-07-11T05:54:25Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2075820987833274448",
+      "rule": "completed",
+      "pattern": 1,
+      "archive_tag": "hint"
+    },
+    {
+      "id": "2075641131002700120",
+      "date": "2026-07-10T17:59:43Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2075641131002700120",
+      "rule": "scheduled",
+      "pattern": 4,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "2075330198887940337",
+      "date": "2026-07-09T21:24:11Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2075330198887940337",
+      "rule": "propagating",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2071740419030053227",
+      "date": "2026-06-29T23:39:41Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2071740419030053227",
+      "rule": "mixed",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2071381664853319742",
+      "date": "2026-06-28T23:54:07Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2071381664853319742",
+      "rule": "hard",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2070653282440405046",
+      "date": "2026-06-26T23:39:48Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2070653282440405046",
+      "rule": "scheduled",
+      "pattern": 2,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2067399435009622521",
+      "date": "2026-06-18T00:10:10Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2067399435009622521",
+      "rule": "mixed",
+      "pattern": 0,
+      "archive_tag": "banked"
+    },
+    {
+      "id": "2062329981548802523",
+      "date": "2026-06-04T00:25:58Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2062329981548802523",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2061106703446450392",
+      "date": "2026-05-31T15:25:06Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2061106703446450392",
+      "rule": "completed",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2058280452851638313",
+      "date": "2026-05-23T20:14:35Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2058280452851638313",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2055707616605835333",
+      "date": "2026-05-16T17:51:03Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2055707616605835333",
+      "rule": "completed",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2048997818673537399",
+      "date": "2026-04-28T05:28:43Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2048997818673537399",
+      "rule": "completed",
+      "pattern": 3,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2046367145588916687",
+      "date": "2026-04-20T23:15:21Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2046367145588916687",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2044943514832871564",
+      "date": "2026-04-17T00:58:21Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2044943514832871564",
+      "rule": "announced",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2042299371602264319",
+      "date": "2026-04-09T17:51:28Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2042299371602264319",
+      "rule": "announced",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2041655710346572085",
+      "date": "2026-04-07T23:13:48Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2041655710346572085",
+      "rule": "announced",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2039248564967424483",
+      "date": "2026-04-01T07:48:39Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2039248564967424483",
+      "rule": "scheduled",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2037346989244096581",
+      "date": "2026-03-27T01:52:28Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2037346989244096581",
+      "rule": "completed",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2031605592352313567",
+      "date": "2026-03-11T05:38:13Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2031605592352313567",
+      "rule": "pressed",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2031216405266481489",
+      "date": "2026-03-10T03:51:43Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2031216405266481489",
+      "rule": "scheduled",
+      "pattern": 0,
+      "archive_tag": "limits"
+    },
+    {
+      "id": "2030474136024400173",
+      "date": "2026-03-08T02:42:13Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2030474136024400173",
+      "rule": "completed",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2029308599835738218",
+      "date": "2026-03-04T21:30:47Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2029308599835738218",
+      "rule": "announced",
+      "pattern": 0,
+      "archive_tag": "unclear"
+    },
+    {
+      "id": "2028649088594436225",
+      "date": "2026-03-03T01:50:07Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2028649088594436225",
+      "rule": "none",
+      "pattern": null,
+      "archive_tag": "other"
+    },
+    {
+      "id": "2004100061933064395",
+      "date": "2025-12-25T08:01:03Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2004100061933064395",
+      "rule": "announced",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2002137269134819610",
+      "date": "2025-12-19T22:01:37Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2002137269134819610",
+      "rule": "completed",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "2001114683047317723",
+      "date": "2025-12-17T02:18:14Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/2001114683047317723",
+      "rule": "hard",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "1995988609896513743",
+      "date": "2025-12-02T22:49:02Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/1995988609896513743",
+      "rule": "completed",
+      "pattern": 0,
+      "archive_tag": "planned"
+    },
+    {
+      "id": "1992370994028388670",
+      "date": "2025-11-22T23:13:56Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/1992370994028388670",
+      "rule": "completed",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "1986166501435711936",
+      "date": "2025-11-05T20:19:29Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/1986166501435711936",
+      "rule": "completed",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    },
+    {
+      "id": "1968163721034994139",
+      "date": "2025-09-17T04:02:52Z",
+      "source": "third_party_copy",
+      "url": "https://x.com/thsottiaux/status/1968163721034994139",
+      "rule": "completed",
+      "pattern": 0,
+      "archive_tag": "needs_context"
+    }
+  ],
+  "event_crosscheck": [
+    {
+      "id": "2137714741552595054",
+      "date": "2026-12-30",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2138086935554113935",
+      "date": "2026-12-30",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "group": "reset",
+      "rule": "propagating"
+    },
+    {
+      "id": "2137685978311720999",
+      "date": "2026-12-28",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2136995950824673692",
+      "date": "2026-12-28",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2136595292728484104",
+      "date": "2026-12-26",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2136713824992731588",
+      "date": "2026-12-26",
+      "url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "group": "reset",
+      "rule": "question"
+    },
+    {
+      "id": "2136547424890200433",
+      "date": "2026-12-25",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2134413765903069224",
+      "date": "2026-12-19",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "group": "reset",
+      "rule": "context"
+    },
+    {
+      "id": "2134162240869916889",
+      "date": "2026-12-19",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2131494304573215049",
+      "date": "2026-12-12",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2127987172976529572",
+      "date": "2026-12-03",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2127647342405054646",
+      "date": "2026-12-02",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2125853628250599730",
+      "date": "2026-11-26",
+      "url": "https://x.com/thsottiaux/status/2125853628250599730",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2125832350203148130",
+      "date": "2026-11-26",
+      "url": null,
+      "group": "credits",
+      "rule": "no_matching_post"
+    },
+    {
+      "id": "2125784147889393806",
+      "date": "2026-11-26",
+      "url": "https://x.com/thsottiaux/status/2125784147889393806",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2125299248782778588",
+      "date": "2026-11-24",
+      "url": "https://x.com/thsottiaux/status/2125299248782778588",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2121007235465577607",
+      "date": "2026-11-12",
+      "url": null,
+      "group": "credits",
+      "rule": "no_matching_post"
+    },
+    {
+      "id": "2120999993079451919",
+      "date": "2026-11-12",
+      "url": "https://x.com/thsottiaux/status/2120999993079451919",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2117022101404096435",
+      "date": "2026-11-01",
+      "url": null,
+      "group": "credits",
+      "rule": "no_matching_post"
+    },
+    {
+      "id": "2116621096580065504",
+      "date": "2026-10-31",
+      "url": null,
+      "group": "credits",
+      "rule": "no_matching_post"
+    },
+    {
+      "id": "2115273253711409208",
+      "date": "2026-10-28",
+      "url": "https://x.com/thsottiaux/status/2115273253711409208",
+      "group": "reset",
+      "rule": "context"
+    },
+    {
+      "id": "2114588174249071102",
+      "date": "2026-10-26",
+      "url": "https://x.com/thsottiaux/status/2114588174249071102",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2114200291319124163",
+      "date": "2026-10-25",
+      "url": "https://x.com/thsottiaux/status/2114200291319124163",
+      "group": "reset",
+      "rule": "context"
+    },
+    {
+      "id": "2113492502355562875",
+      "date": "2026-10-23",
+      "url": "https://x.com/thsottiaux/status/2113492502355562875",
+      "group": "reset",
+      "rule": "context"
+    },
+    {
+      "id": "2113162277688070445",
+      "date": "2026-10-22",
+      "url": "https://x.com/thsottiaux/status/2113162277688070445",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2112432076767289678",
+      "date": "2026-10-20",
+      "url": "https://x.com/thsottiaux/status/2112432076767289678",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2111492738025959922",
+      "date": "2026-10-17",
+      "url": "https://x.com/thsottiaux/status/2111492738025959922",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2110595554036400151",
+      "date": "2026-10-15",
+      "url": "https://x.com/thsottiaux/status/2110595554036400151",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2109812360596865224",
+      "date": "2026-10-13",
+      "url": "https://x.com/thsottiaux/status/2109812360596865224",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2109132167112782291",
+      "date": "2026-10-11",
+      "url": "https://x.com/thsottiaux/status/2109132167112782291",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2107975486798164736",
+      "date": "2026-10-07",
+      "url": null,
+      "group": "credits",
+      "rule": "no_matching_post"
+    },
+    {
+      "id": "2107913674593644711",
+      "date": "2026-10-07",
+      "url": "https://x.com/thsottiaux/status/2107913674593644711",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2107676072871600470",
+      "date": "2026-10-07",
+      "url": "https://x.com/thsottiaux/status/2107676072871600470",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2106131810921136451",
+      "date": "2026-10-02",
+      "url": "https://x.com/thsottiaux/status/2106131810921136451",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2105008012525769969",
+      "date": "2026-09-29",
+      "url": null,
+      "group": "credits",
+      "rule": "no_matching_post"
+    },
+    {
+      "id": "2103911959544610829",
+      "date": "2026-09-26",
+      "url": "https://x.com/thsottiaux/status/2103911959544610829",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2102463847714247142",
+      "date": "2026-09-22",
+      "url": "https://x.com/thsottiaux/status/2102463847714247142",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2098685367058612394",
+      "date": "2026-09-12",
+      "url": "https://x.com/thsottiaux/status/2098685367058612394",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2097752790177370535",
+      "date": "2026-09-09",
+      "url": "https://x.com/thsottiaux/status/2097752790177370535",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2097043464538264003",
+      "date": "2026-09-08",
+      "url": "https://x.com/thsottiaux/status/2097043464538264003",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2096035437299237298",
+      "date": "2026-09-05",
+      "url": "https://x.com/thsottiaux/status/2096035437299237298",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2095979536043401428",
+      "date": "2026-09-04",
+      "url": "https://x.com/thsottiaux/status/2095979536043401428",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2095651088502591861",
+      "date": "2026-09-03",
+      "url": "https://x.com/thsottiaux/status/2095651088502591861",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2094252447271366730",
+      "date": "2026-08-31",
+      "url": "https://x.com/thsottiaux/status/2094252447271366730",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2093801758665715784",
+      "date": "2026-08-29",
+      "url": "https://x.com/thsottiaux/status/2093801758665715784",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2093014447833116908",
+      "date": "2026-08-27",
+      "url": "https://x.com/thsottiaux/status/2093014447833116908",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2092311059197808936",
+      "date": "2026-08-25",
+      "url": "https://x.com/thsottiaux/status/2092311059197808936",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2091688655828246890",
+      "date": "2026-08-24",
+      "url": "https://x.com/thsottiaux/status/2091688655828246890",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2090964822422949999",
+      "date": "2026-08-22",
+      "url": "https://x.com/thsottiaux/status/2090964822422949999",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2090947196107764189",
+      "date": "2026-08-21",
+      "url": "https://x.com/thsottiaux/status/2090947196107764189",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2090766694897619318",
+      "date": "2026-08-21",
+      "url": "https://x.com/thsottiaux/status/2090766694897619318",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2087706104814023111",
+      "date": "2026-08-13",
+      "url": "https://x.com/thsottiaux/status/2087706104814023111",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2086972802457063486",
+      "date": "2026-08-11",
+      "url": "https://x.com/thsottiaux/status/2086972802457063486",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2086188036493344823",
+      "date": "2026-08-08",
+      "url": "https://x.com/thsottiaux/status/2086188036493344823",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2083395449814229287",
+      "date": "2026-08-01",
+      "url": "https://x.com/thsottiaux/status/2083395449814229287",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2082317452755751098",
+      "date": "2026-07-29",
+      "url": "https://x.com/thsottiaux/status/2082317452755751098",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2081940052154933696",
+      "date": "2026-07-28",
+      "url": "https://x.com/thsottiaux/status/2081940052154933696",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2081096447718723984",
+      "date": "2026-07-25",
+      "url": "https://x.com/thsottiaux/status/2081096447718723984",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2079609157934886975",
+      "date": "2026-07-21",
+      "url": "https://x.com/thsottiaux/status/2079609157934886975",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2078320950488297917",
+      "date": "2026-07-18",
+      "url": "https://x.com/thsottiaux/status/2078320950488297917",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2077607697487188198",
+      "date": "2026-07-16",
+      "url": "https://x.com/thsottiaux/status/2077607697487188198",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2077114635308986427",
+      "date": "2026-07-14",
+      "url": "https://x.com/thsottiaux/status/2077114635308986427",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2076735790567338203",
+      "date": "2026-07-13",
+      "url": "https://x.com/thsottiaux/status/2076735790567338203",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2076418567143408112",
+      "date": "2026-07-12",
+      "url": "https://x.com/thsottiaux/status/2076418567143408112",
+      "group": "credits",
+      "rule": "banked"
+    },
+    {
+      "id": "2075820987833274448",
+      "date": "2026-07-11",
+      "url": "https://x.com/thsottiaux/status/2075820987833274448",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2075641131002700120",
+      "date": "2026-07-10",
+      "url": "https://x.com/thsottiaux/status/2075641131002700120",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2075330198887940337",
+      "date": "2026-07-09",
+      "url": "https://x.com/thsottiaux/status/2075330198887940337",
+      "group": "reset",
+      "rule": "propagating"
+    },
+    {
+      "id": "2071740419030053227",
+      "date": "2026-06-29",
+      "url": "https://x.com/thsottiaux/status/2071740419030053227",
+      "group": "reset",
+      "rule": "mixed"
+    },
+    {
+      "id": "2071381664853319742",
+      "date": "2026-06-28",
+      "url": "https://x.com/thsottiaux/status/2071381664853319742",
+      "group": "reset",
+      "rule": "hard"
+    },
+    {
+      "id": "2070653282440405046",
+      "date": "2026-06-26",
+      "url": "https://x.com/thsottiaux/status/2070653282440405046",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2067399435009622521",
+      "date": "2026-06-18",
+      "url": "https://x.com/thsottiaux/status/2067399435009622521",
+      "group": "reset",
+      "rule": "mixed"
+    },
+    {
+      "id": "2062329981548802523",
+      "date": "2026-06-04",
+      "url": "https://x.com/thsottiaux/status/2062329981548802523",
+      "group": "reset",
+      "rule": "none"
+    },
+    {
+      "id": "2061106703446450392",
+      "date": "2026-05-31",
+      "url": "https://x.com/thsottiaux/status/2061106703446450392",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2058280452851638313",
+      "date": "2026-05-23",
+      "url": "https://x.com/thsottiaux/status/2058280452851638313",
+      "group": "reset",
+      "rule": "none"
+    },
+    {
+      "id": "2055707616605835333",
+      "date": "2026-05-16",
+      "url": "https://x.com/thsottiaux/status/2055707616605835333",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2048997818673537399",
+      "date": "2026-04-28",
+      "url": "https://x.com/thsottiaux/status/2048997818673537399",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2046367145588916687",
+      "date": "2026-04-20",
+      "url": "https://x.com/thsottiaux/status/2046367145588916687",
+      "group": "reset",
+      "rule": "none"
+    },
+    {
+      "id": "2044943514832871564",
+      "date": "2026-04-17",
+      "url": "https://x.com/thsottiaux/status/2044943514832871564",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2042299371602264319",
+      "date": "2026-04-09",
+      "url": "https://x.com/thsottiaux/status/2042299371602264319",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2041655710346572085",
+      "date": "2026-04-07",
+      "url": "https://x.com/thsottiaux/status/2041655710346572085",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2039248564967424483",
+      "date": "2026-04-01",
+      "url": "https://x.com/thsottiaux/status/2039248564967424483",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2037346989244096581",
+      "date": "2026-03-27",
+      "url": "https://x.com/thsottiaux/status/2037346989244096581",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2031605592352313567",
+      "date": "2026-03-11",
+      "url": "https://x.com/thsottiaux/status/2031605592352313567",
+      "group": "reset",
+      "rule": "pressed"
+    },
+    {
+      "id": "2031216405266481489",
+      "date": "2026-03-10",
+      "url": "https://x.com/thsottiaux/status/2031216405266481489",
+      "group": "reset",
+      "rule": "scheduled"
+    },
+    {
+      "id": "2030474136024400173",
+      "date": "2026-03-08",
+      "url": "https://x.com/thsottiaux/status/2030474136024400173",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2029308599835738218",
+      "date": "2026-03-04",
+      "url": "https://x.com/thsottiaux/status/2029308599835738218",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2028649088594436225",
+      "date": "2026-03-03",
+      "url": "https://x.com/thsottiaux/status/2028649088594436225",
+      "group": "reset",
+      "rule": "none"
+    },
+    {
+      "id": "2004100061933064395",
+      "date": "2025-12-25",
+      "url": "https://x.com/thsottiaux/status/2004100061933064395",
+      "group": "reset",
+      "rule": "announced"
+    },
+    {
+      "id": "2002137269134819610",
+      "date": "2025-12-19",
+      "url": "https://x.com/thsottiaux/status/2002137269134819610",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "2001114683047317723",
+      "date": "2025-12-17",
+      "url": "https://x.com/thsottiaux/status/2001114683047317723",
+      "group": "reset",
+      "rule": "hard"
+    },
+    {
+      "id": "1995988609896513743",
+      "date": "2025-12-02",
+      "url": "https://x.com/thsottiaux/status/1995988609896513743",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "1992370994028388670",
+      "date": "2025-11-22",
+      "url": "https://x.com/thsottiaux/status/1992370994028388670",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "1986863197803192782",
+      "date": "2025-11-07",
+      "url": "https://x.com/thsottiaux/status/1986863197803192782",
+      "group": "boost",
+      "rule": "no_matching_post"
+    },
+    {
+      "id": "1986166501435711936",
+      "date": "2025-11-05",
+      "url": "https://x.com/thsottiaux/status/1986166501435711936",
+      "group": "reset",
+      "rule": "completed"
+    },
+    {
+      "id": "1968163721034994139",
+      "date": "2025-09-17",
+      "url": "https://x.com/thsottiaux/status/1968163721034994139",
+      "group": "reset",
+      "rule": "completed"
+    }
+  ]
+}

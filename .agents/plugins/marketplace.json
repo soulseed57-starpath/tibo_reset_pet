@@ -1,0 +1,20 @@
+{
+  "name": "tibo-local",
+  "interface": {
+    "displayName": "Tibo Local"
+  },
+  "plugins": [
+    {
+      "name": "tibo-desk",
+      "source": {
+        "source": "local",
+        "path": "./tibo_reset_pet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

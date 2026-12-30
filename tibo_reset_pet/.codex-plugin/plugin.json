@@ -1,0 +1,14 @@
+{
+  "name": "tibo-desk",
+  "version": "1.7.1",
+  "description": "Tibo 桌宠与 X 动态阅读器",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Tibo Reset Pet",
+    "shortDescription": "打开桌宠、查看近期动态并翻译",
+    "defaultPrompt": [
+      "打开 Tibo 桌宠",
+      "总结 Tibo 最近的额度消息"
+    ]
+  }
+}

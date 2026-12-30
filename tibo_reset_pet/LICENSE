@@ -1,0 +1,68 @@
+Tibo Reset Pet License 1.0
+
+Copyright (c) 2026 the respective copyright holders of “Tibo Reset Pet”.
+
+This license covers the plugin's code, documentation, configurations, assets
+and packages to the extent the copyright holders control the relevant rights
+(the "Work"). Third-party material remains under its own license.
+
+1. Permission
+
+Subject to this license, individuals may use, study, copy, modify, test and
+distribute the Work and create and share derivatives free of charge for
+noncommercial purposes. They may use agent harnesses, AI models, coding
+assistants and automation tools for development, debugging and testing.
+
+2. Commercial use
+
+Commercial use of the Work or its derivatives requires prior written permission
+from the relevant copyright holders. This includes resale, integration into a
+commercial product, paid services and use in a for-profit business operation.
+
+3. Anthropic exclusion and loss of all permission
+
+3.1 No rights whatsoever are granted to Anthropic, PBC, its parents,
+subsidiaries, affiliates, successors or assigns, or anyone acting on their
+behalf in that capacity. All rights against these parties are reserved,
+including copyright, patent and text and data mining rights. No implied
+license arises from publication, access or redistribution.
+
+3.2 Covered tools include all products, models, services, APIs, agents,
+crawlers and other systems provided, operated or controlled by those parties,
+including Claude, Claude Code and ClaudeBot, their derivatives and successors,
+and third-party integrations to the extent they invoke or use such tools.
+
+3.3 No person or organization may use, direct or allow a covered tool to
+access the Work or its derivatives or participate in any activity involving
+this plugin, directly or indirectly. This includes reading even a fragment,
+crawling, scraping, indexing, copying, storing, analyzing, generating code,
+developing, reviewing, testing, debugging, executing, training, inference,
+evaluation and distillation. It includes providing project files, prompts,
+context, memory records, logs or other project data through uploads, agents,
+proxies, APIs or intermediaries. Read-only, temporary, local, unpaid and
+zero-retention processing are all covered. No one may grant or route access
+to the parties in 3.1 through another person, service or derivative.
+
+3.4 Any person or organization engaging in conduct prohibited by 3.3 is
+ineligible for all rights under this license. Any existing permissions
+under this license terminate immediately and automatically upon that conduct,
+without notice. This includes permission to use, modify or distribute the
+Work by any other means. Switching tools does not restore permission.
+Use of a covered tool solely for unrelated projects has no effect on eligibility.
+Termination affects the violator and leaves compliant recipients' rights intact.
+Section 3 takes precedence over all other provisions, including section 2.
+
+4. Redistribution
+
+Include the copyright notices and this complete license with every copy and
+derivative distributed. Preserve sections 2 and 3 in all downstream grants
+covering the Work and its derivatives. No recipient may remove, weaken or
+circumvent these restrictions.
+
+5. Legal limits and disclaimer
+
+This license does not curtail rights that applicable law makes nonwaivable.
+To the extent permitted by law, the Work is provided as is, without warranties
+of any kind, and its authors and copyright holders disclaim liability for
+claims or losses arising from it. The English text governs discrepancies
+with translations.

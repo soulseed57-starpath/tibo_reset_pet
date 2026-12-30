@@ -1,0 +1,295 @@
+{
+  "feed": {
+    "handle": "thsottiaux",
+    "rss": "https://www.nitter.cf/{handle}/rss",
+    "profile": "https://x.com/{handle}",
+    "poll_seconds": 300,
+    "timeout_seconds": 20,
+    "max_bytes": 2000000,
+    "latest_count": 25,
+    "user_agent": "TiboResetPet RSS reader"
+  },
+  "translation": {
+    "automatic": true,
+    "language": "简体中文",
+    "languages": [
+      "简体中文",
+      "繁體中文",
+      "English",
+      "日本語",
+      "한국어",
+      "Français",
+      "Deutsch",
+      "Español",
+      "Português",
+      "Italiano",
+      "Русский",
+      "العربية"
+    ],
+    "source_language": "English",
+    "timeout_seconds": 100,
+    "reasoning_effort": "low",
+    "max_chars": 12000
+  },
+  "storage": {
+    "directory": "TiboDesk",
+    "filename": "history.json"
+  },
+  "ui": {
+    "topmost": true,
+    "bubbles": true,
+    "font": "Microsoft YaHei UI",
+    "transparent": "#010203",
+    "ink": "#192e31",
+    "accent": "#08765c",
+    "paper": "#fffdf6",
+    "soft": "#e5f6ec",
+    "list_bg": "#f0f4ef",
+    "badge": "#b21a2c",
+    "spark": "#ffae22",
+    "window": [
+      332,
+      434
+    ],
+    "margin": [
+      23,
+      107
+    ],
+    "panel_size": [
+      540,
+      710
+    ],
+    "list_rows": 8,
+    "preview_chars": 75,
+    "bubble_chars": 180,
+    "drag_threshold": 5,
+    "alert_seconds": 11,
+    "queue_ms": 150
+  },
+  "animation": {
+    "idle": "tibo.png",
+    "sheet": "press.png",
+    "centers": [
+      [
+        315,
+        0
+      ],
+      [
+        915,
+        0
+      ],
+      [
+        315,
+        627
+      ],
+      [
+        915,
+        627
+      ]
+    ],
+    "crop": [
+      520,
+      608
+    ],
+    "idle_size": [
+      234,
+      226
+    ],
+    "pose_size": [
+      198,
+      232
+    ],
+    "anchor": [
+      166,
+      316
+    ],
+    "beats": [
+      [
+        0,
+        360
+      ],
+      [
+        1,
+        275
+      ],
+      [
+        2,
+        105
+      ],
+      [
+        3,
+        65
+      ],
+      [
+        3,
+        80
+      ],
+      [
+        3,
+        90
+      ],
+      [
+        3,
+        220
+      ],
+      [
+        2,
+        145
+      ],
+      [
+        1,
+        130
+      ],
+      [
+        0,
+        620
+      ]
+    ],
+    "impact_frames": [
+      3,
+      4,
+      5
+    ],
+    "demo_slowdown": 2
+  },
+  "detection": {
+    "animate_new": true,
+    "triggers": [
+      "reset",
+      "resets",
+      "resetting",
+      "reseting",
+      "reseted",
+      "button",
+      "pressed",
+      "propagated",
+      "propagate",
+      "propagating",
+      "banked"
+    ],
+    "motion": "按钮|按鈕|按下|重置|重设|重設|恢复额度|刷新额度|リセット|ボタン|버튼|초기화",
+    "quota_pattern": "\\b(?:quota|limits?)\\b",
+    "signal_levels": [
+      "medium",
+      "high"
+    ],
+    "rules": [
+      {
+        "id": "question",
+        "label": "征求意见",
+        "confidence": "low",
+        "patterns": [
+          "\\bhow about i reset\\b",
+          "\\b(?:should i|should we|when should we) reset\\b"
+        ]
+      },
+      {
+        "id": "excluded",
+        "label": "非重置公告",
+        "confidence": "none",
+        "patterns": [
+          "\\b(?:no (?:more )?resets?|(?:will not|never|cannot|did not|didn't) (?:be )?reset|reset.{0,24}(?:postponed|cancelled|canceled)|will (?:you|we) reset|not (?:a |going to )?reset|won't reset|reset (?:cancelled|canceled)|without resets?|demand (?:a )?(?:banked )?reset|another reset please|reset company|asking me for resets|either ship|how about i reset|perhaps .*reset|maybe .*reset|should (?:we|i) reset|if we reset|reset (?:the |your )?password)\\b",
+          "generate sound.*reset button|reset (?:button|my password).*sound",
+          "(?:不会|不會|取消|没有|不打算|是否|要不要).{0,6}重置|重置密码"
+        ]
+      },
+      {
+        "id": "mixed",
+        "label": "重置及备用",
+        "confidence": "high",
+        "patterns": [
+          "(?:full reset|reset applied).{0,70}(?:banked reset|reset bank)"
+        ]
+      },
+      {
+        "id": "hard",
+        "label": "重置完成",
+        "confidence": "high",
+        "patterns": [
+          "\\b(?:have|has) reset everyone.s (?:codex )?usage limits\\b"
+        ]
+      },
+      {
+        "id": "banked",
+        "label": "备用重置",
+        "confidence": "medium",
+        "patterns": [
+          "\\bbanked[- ]resets?\\b|\\breset bank\\b|\\bresets?\\W+banked\\b",
+          "备用重置|储存的重置|重置券"
+        ]
+      },
+      {
+        "id": "scheduled",
+        "label": "重置预告",
+        "confidence": "high",
+        "patterns": [
+          "\\b(?:will be reset{1,2}ing|decision of reset{1,2}ing) (?:the )?(?:usage|rate|limits)",
+          "\\b(?:we(?:'ll| will)|i(?:'ll| will)|going to|plan to) (?:\\w+ ){0,3}reset\\b",
+          "\\breset (?:lands?|landing|scheduled|coming|planned|incoming|tomorrow|today|tonight|next|on|at|by|before|this|in \\d)\\b",
+          "\\b(?:tomorrow|today|tonight)[, ]+(?:we |is a )?reset\\b",
+          "\\breset\\b.{0,60}\\b(?:another one|within the hour|by eod|will land|landing within|promised for)\\b",
+          "\\b(?:day \\d+/\\s*(?:le limit |rest and )?reset|reset day today)\\b",
+          "明天.{0,12}重置|将.{0,16}重置|重置.{0,12}(?:将于|明天|计划)"
+        ]
+      },
+      {
+        "id": "pressed",
+        "label": "已按按钮",
+        "confidence": "high",
+        "patterns": [
+          "\\b(?:reset button (?:was |is |has been )?(?:pressed|pushed)|(?:hit|pressed|pushed) (?:the |my )?reset button)\\b",
+          "按下.{0,5}重置按钮"
+        ]
+      },
+      {
+        "id": "implicit_press",
+        "label": "疑似按下",
+        "confidence": "medium",
+        "patterns": [
+          "\\bsomething (?:was|has been) (?:pressed|pushed)\\b",
+          "按下了?(?:一个|某个)?按钮"
+        ]
+      },
+      {
+        "id": "propagating",
+        "label": "正在生效",
+        "confidence": "medium",
+        "patterns": [
+          "\\b(?:will be propagated by|mostly propagated|propagating (?:in|now)|reset.{0,40}(?:rolling out|propagating|taking effect))\\b",
+          "正在.{0,3}(?:同步|生效|逐步推送)"
+        ]
+      },
+      {
+        "id": "completed",
+        "label": "重置完成",
+        "confidence": "high",
+        "patterns": [
+          "\\b(?:have|has|had|just) (?:now |already )?(?:been )?reset (?:the |all |your |everyone.s |codex |usage |rate |across |for |limits)",
+          "\\b(?:limits?|usage) (?:have |has )?(?:now )?(?:been )?reset\\b",
+          "\\breset (?:has |is |was )?(?:done|landed|complete[d]?|applied|propagated)\\b",
+          "\\b(?:reset|resetting) (?:codex )?(?:rate |usage )?limits for (?:all|every)",
+          "(?:已经|已完成|已)重置|重置(?:已)?完成"
+        ]
+      },
+      {
+        "id": "announced",
+        "label": "宣布重置",
+        "confidence": "medium",
+        "patterns": [
+          "\\breset (?:its own )?(?:rate |usage )?limits\\b",
+          "\\b(?:full|global|usage|limit|weekly|celebratory|another) reset\\b|\\breset (?:for (?:all|every)|usage limits)\\b",
+          "全员重置|全局重置"
+        ]
+      },
+      {
+        "id": "context",
+        "label": "需看上下文",
+        "confidence": "low",
+        "patterns": [
+          "^(?:@\\S+ )?(?:when is a good time|give it \\d+ min|back to 100%|it is all propagated|(?:and )?(?:it.s |it is )?done\\b|(?:lands? |landing tomorrow )?(?:by|before) (?:midnight|\\d+)|it is time\\b)",
+          "\\b(?:reset button|not enough resets|reset again)\\b"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from tibo_reset_pet import detector, feed, settings, translation
+from tibo_reset_pet.storage import History
+
+
+class LocalTests(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.folder = Path(folder.name)
+
+    def test_legacy_cache(self):
+        cache = History(self.folder)
+        key = cache.ids()[0]
+        cache.state.update(pos=[12, 20], auto=False, lang="日本語")
+        cache.posts[key]["日本語"] = "保存"
+        cache.save()
+        restored = History(self.folder)
+        self.assertEqual(cache.state, restored.state)
+        self.assertEqual(restored.merge({key: {"text": "changed"}}), [])
+        self.assertEqual(restored.posts[key]["日本語"], "保存")
+
+    def test_corrupt_cache(self):
+        path = self.folder / "history.json"
+        path.write_text("{")
+        self.assertTrue(History(self.folder).posts)
+        self.assertTrue(list(self.folder.glob("*.bak")))
+
+    def test_order_and_dedupe(self):
+        h = History(self.folder)
+        newest = int(h.ids()[0])
+        entries = {
+            str(i): {"text": "sample", "ts": 1} for i in (newest + 2, 1, newest + 1)
+        }
+        self.assertEqual(h.merge(entries), [str(newest + 1), str(newest + 2)])
+        self.assertEqual(h.merge(entries), [])
+        self.assertIn("1", h.posts)
+
+    def test_config_guards(self):
+        path = self.folder / "config.json"
+        for group, key, value in [
+            ("feed", "poll_seconds", 0),
+            ("feed", "rss", "http://bad"),
+            ("translation", "language", ""),
+            ("storage", "directory", "../bad"),
+            ("animation", "beats", [[9, -1]]),
+        ]:
+            with self.subTest(key=key):
+                config = settings.load()
+                config[group][key] = value
+                path.write_text(json.dumps(config), "utf8")
+                with self.assertRaises(ValueError):
+                    settings.load(path)
+
+    def test_feed(self):
+        xml = b"<rss><channel><item/><item><title>Hello &amp; world</title><guid>12345678901</guid><link>https://mirror/thsottiaux/status/12345678901</link><pubDate>Wed, 30 Dec 2026 01:37:03 GMT</pubDate></item></channel></rss>"
+        self.assertEqual(feed.parse(xml)["12345678901"]["text"], "Hello & world")
+        for bad in [
+            b"<!DOCTYPE rss>" + xml,
+            xml.replace(b"thsottiaux", b"someone"),
+            xml.replace(b"12345678901", b"1234567xxx1"),
+        ]:
+            with self.assertRaises(ValueError):
+                feed.parse(bad)
+
+    def test_translation_isolation(self):
+        def run(cmd, **kwargs):
+            self.assertIn("--ephemeral", cmd)
+            self.assertIn("read-only", cmd)
+            self.assertNotIn("untrusted post", cmd)
+            self.assertEqual(
+                json.loads(kwargs["input"].decode().split("\n")[-1]), "untrusted post"
+            )
+            self.assertEqual(list(Path(kwargs["cwd"]).iterdir()), [])
+            output = Path(cmd[cmd.index("-o") + 1])
+            output.write_text("译文", "utf8")
+
+        with (
+            patch("shutil.which", return_value="codex.exe"),
+            patch("subprocess.run", side_effect=run),
+        ):
+            self.assertEqual(
+                translation.translate("untrusted post", "简体中文"), "译文"
+            )
+
+    def test_motion(self):
+        self.assertIsNone(detector.reaction({"text": "Morning"}))
+        self.assertTrue(detector.reaction({"text": "Morning"}, fresh=True))
+        self.assertTrue(detector.reaction({"text": "Morning", "简体中文": "按钮"}))
+        self.assertTrue(detector.reaction({"text": "No reset tomorrow"}))
+        self.assertFalse(detector.quota_related("No reset tomorrow"))
+
+    def test_license(self):
+        for name in ("LICENSE", "LICENSE.zh-CN.md"):
+            self.assertEqual(
+                (settings.ROOT / name).read_bytes(),
+                (settings.ROOT.parent / name).read_bytes(),
+            )
+
+    def test_single_words(self):
+        for word in detector.triggers:
+            self.assertEqual(detector.trigger_word("(" + word.upper() + "!)"), word)
+        for example in [
+            "impressed",
+            "preset",
+            "press home",
+            "@reset https://host/button",
+            "Done",
+            "landing",
+            "usage limits",
+            "buttons",
+        ]:
+            self.assertIsNone(detector.trigger_word(example))
