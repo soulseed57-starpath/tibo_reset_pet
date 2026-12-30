@@ -1,7 +1,7 @@
 import sys
 import tempfile
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 from tibo_reset_pet.storage import History
 
@@ -19,6 +19,16 @@ class WindowsTests(unittest.TestCase):
             app = App(root, History(folder), offline=True)
             root.update()
             canvas = app.pet.c
+            with patch("tibo_reset_pet.pet.time.time", return_value=1798594623):
+                app.render()
+                header, footer, body = [
+                    obj for obj in canvas.find_withtag("bubble")
+                    if canvas.type(obj) == "text"
+                ]
+                self.assertIn("00:22:57", canvas.itemcget(footer, "text"))
+                self.assertLess(canvas.bbox(header)[2], 328)
+                self.assertLess(canvas.bbox(body)[3], canvas.bbox(footer)[1])
+                self.assertIsNotNone(app.pet.countdown)
 
             def click(y):
                 for event in ("<Motion>", "<ButtonPress-1>", "<ButtonRelease-1>"):
@@ -26,6 +36,7 @@ class WindowsTests(unittest.TestCase):
                 root.update()
 
             click(270)
+            self.assertIsNone(app.pet.countdown)
             self.assertFalse(canvas.find_withtag("bubble"))
             self.assertFalse(History(folder).state["bubbles"])
             click(355)

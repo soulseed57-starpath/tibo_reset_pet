@@ -8,8 +8,9 @@ from collections import deque
 
 from .detector import classify, reaction
 from .feed import fetch
-from .panel import Panel, context_menu, date
+from .panel import Panel, context_menu
 from .pet import Pet
+from .post_time import publication, schedule
 from .settings import FEED, TRANSLATION, UI
 from .translation import translate
 
@@ -93,13 +94,16 @@ class App:
         tag = classify(post["text"])["label"]
         self.panel.display(self.current, post, language, tag)
         suffix = tag or ("GPT" if tr else "")
-        title = "Tibo   /   " + date(post)[5:] + ("   ·   " + suffix if suffix else "")
+        title = "Tibo" + ("   ·   " + suffix if suffix else "")
+        title += "\n" + publication(post["ts"], compact=True)
         text = tr or (
             "正在翻译成" + language + "…"
             if (self.current, language) in self.pending
             else post["text"]
         )
-        self.pet.bubble(title if self.bubbles.get() else "", text.strip(), language)
+        self.pet.bubble(
+            title if self.bubbles.get() else "", text.strip(), language, schedule(post)
+        )
 
     def react(self, fresh=False):
         if self.reacted:

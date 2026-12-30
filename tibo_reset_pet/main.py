@@ -1,9 +1,10 @@
 import argparse
 import ctypes
 import tempfile
-from datetime import datetime
+import time
 
 from .feed import fetch, link
+from .post_time import publication, schedule
 from .settings import FEED
 from .storage import History
 
@@ -17,10 +18,14 @@ def latest(history):
     for key in history.ids()[: FEED["latest_count"]]:
         post = history.posts[key]
         print(
-            datetime.fromtimestamp(post["ts"]).strftime("%Y-%m-%d %H:%M"),
+            publication(post["ts"]),
             link(key),
             post["text"],
         )
+        event = schedule(post)
+        if event:
+            print(f"公告时间 {event.target:%Y-%m-%d %H:%M %Z}")
+            print(event.display(time.time()))
 
 
 def main():

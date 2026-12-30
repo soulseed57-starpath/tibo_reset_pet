@@ -8,6 +8,7 @@ from tkinter import ttk
 from .detector import classify, quota_related
 from .feed import link
 from .pet import font
+from .post_time import publication
 from .settings import FEED, PROFILE, TRANSLATION, UI
 
 
@@ -151,7 +152,7 @@ class Panel:
 
     def display(self, key, post, language, tag):
         self.current = key
-        self.stamp.config(text=date(post) + "   ·   本地时间    " + tag)
+        self.stamp.config(text=publication(post["ts"]) + "    " + tag, justify="left")
         self.detail.config(state="normal")
         self.detail.delete("1.0", "end")
         if post.get(language):

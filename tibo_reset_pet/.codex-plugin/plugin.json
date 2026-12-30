@@ -1,6 +1,6 @@
 {
   "name": "tibo-desk",
-  "version": "1.7.1",
+  "version": "1.8.0",
   "description": "Tibo 桌宠与 X 动态阅读器",
   "skills": "./skills/",
   "interface": {

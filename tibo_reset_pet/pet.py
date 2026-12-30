@@ -2,6 +2,7 @@
 
 import math
 import re
+import time
 import tkinter as tk
 from tkinter.font import Font
 
@@ -40,6 +41,7 @@ class Pet:
         self.on_frame = None
         self.on_finish = None
         self.timer = None
+        self.countdown = None
         root.title("Tibo Reset Pet")
         root.overrideredirect(True)
         root.configure(bg=UI["transparent"])
@@ -136,29 +138,49 @@ class Pet:
             tags=tag,
         )
 
-    def bubble(self, title, text, language):
+    def bubble(self, title, text, language, event=None):
         c = self.c
+        if self.countdown is not None:
+            self.root.after_cancel(self.countdown)
+            self.countdown = None
         c.delete("bubble")
         if not title:
             return
         self.box(2, 4, 328, 181, 22, UI["ink"], "bubble")
         self.box(4, 6, 324, 177, 21, UI["paper"], "bubble")
         c.create_polygon(147, 181, 166, 201, 185, 181, fill=UI["paper"], tags="bubble")
-        c.create_text(
+        header = c.create_text(
             20,
-            26,
-            anchor="w",
+            12,
+            anchor="nw",
             text=title,
-            font=font(9, True),
+            font=font(-12, True),
             fill=UI["accent"],
             tags="bubble",
         )
+        bottom = 169
+        if event:
+            footer = c.create_text(
+                20, 173, anchor="sw", font=font(-12, True),
+                fill=UI["accent"], tags="bubble",
+            )
+
+            def tick():
+                now = time.time()
+                c.itemconfigure(footer, text=event.display(now))
+                self.countdown = None
+                if now < event.target.timestamp():
+                    self.countdown = self.root.after(1000, tick)
+
+            tick()
+            bottom = c.bbox(footer)[1] - 9
+            c.create_line(20, bottom + 4, 312, bottom + 4, fill=UI["soft"], tags="bubble")
         short = text[: UI["bubble_chars"]]
         if language in ("简体中文", "繁體中文"):
             short = wrap_chinese(short, self.body_font.measure)
         obj = c.create_text(
             20,
-            46,
+            c.bbox(header)[3] + 5,
             anchor="nw",
             text=short + ("…" if len(text) > UI["bubble_chars"] else ""),
             width=292,
@@ -166,7 +188,7 @@ class Pet:
             fill=UI["ink"],
             tags="bubble",
         )
-        while len(short) > 3 and c.bbox(obj)[3] > 169:
+        while len(short) > 3 and c.bbox(obj)[3] > bottom:
             short = short[:-3]
             c.itemconfigure(obj, text=short + "…")
         c.tag_bind("bubble", "<Button-1>", lambda e: self.open_list())
