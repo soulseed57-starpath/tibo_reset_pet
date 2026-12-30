@@ -56,11 +56,25 @@ class Pet:
                 s - length - offset
                 for s, length, offset in zip(self.screen, UI["window"], UI["margin"])
             ]
-        self.place(*position)
+        self.has_bubble = False
+        self.animating = False
         self.c = tk.Canvas(
             root, width=w, height=h, bg=UI["transparent"], highlightthickness=0
         )
-        self.c.pack()
+        # The demo captures a single canvas. On desktop, resizing a color-keyed
+        # window can expose its black backing surface for one frame.
+        self.bubble_window = None
+        self.bubble_canvas = self.c
+        if not record:
+            window = self.bubble_window = tk.Toplevel(root, bg=UI["transparent"])
+            window.withdraw()
+            window.overrideredirect(True)
+            window.attributes("-transparentcolor", UI["transparent"])
+            window.attributes("-topmost", UI["topmost"])
+            self.bubble_canvas = tk.Canvas(
+                window, width=w, height=202, bg=UI["transparent"], highlightthickness=0
+            )
+            self.bubble_canvas.pack()
         self.body_font = Font(root, font=font(11))
         sheet = Image.open(ASSETS / anim["sheet"]).convert("RGBA")
         self.poses = []
@@ -77,16 +91,47 @@ class Pet:
         idle.thumbnail(anim["idle_size"], Image.Resampling.LANCZOS)
         self.idle = ImageTk.PhotoImage(idle)
         self.item = self.c.create_image(*anim["anchor"], image=self.idle, tags="pet")
+        x, y = self.c.bbox(self.item)[:2]
+        left, top, right, bottom = idle.getchannel("A").getbbox()
+        self.idle_bounds = x + left, y + top, x + right, y + bottom
+        self.pet_geometry = None
+        self.place(*position)
         self.c.tag_bind("pet", "<ButtonPress-1>", self.start)
         self.c.tag_bind("pet", "<B1-Motion>", self.drag)
         self.c.tag_bind("pet", "<ButtonRelease-1>", self.end)
 
     def place(self, x, y):
-        w, h = UI["window"]
+        self.position = x, y
+        self.layout()
+
+    def layout(self):
+        # Saved positions and pointer events use the full canvas origin.
+        # Only the visible part of that canvas needs a desktop window.
+        if self.bubble_window is None:
+            left, top, right, bottom = 0, 0, *UI["window"]
+        elif self.animating:
+            left, top = 0, anim["anchor"][1] - anim["pose_size"][1] // 2
+            right, bottom = UI["window"]
+        else:
+            left, top, right, bottom = self.idle_bounds
+        w, h = right - left, bottom - top
         sw, sh = self.screen
-        self.root.geometry(
-            f"{w}x{h}+{max(0, min(sw - w, x))}+{max(0, min(sh - h - 40, y))}"
-        )
+        x, y = self.position
+        if self.has_bubble:
+            full_w, full_h = UI["window"]
+            x = max(0, min(sw - full_w, x))
+            y = max(0, min(sh - full_h - 40, y))
+            if self.bubble_window is not None:
+                self.bubble_window.geometry(f"+{x}+{y}")
+        else:
+            x = max(-left, min(sw - right, x))
+            y = max(-top, min(sh - bottom - 40, y))
+        self.visible_origin = x, y
+        geometry = f"{w}x{h}+{x + left}+{y + top}"
+        if geometry != self.pet_geometry:
+            self.c.place(x=-left, y=-top)
+            self.root.geometry(geometry)
+            self.pet_geometry = geometry
 
     def start(self, event):
         self.anchor = event.x, event.y, event.x_root, event.y_root
@@ -103,12 +148,14 @@ class Pet:
     def end(self, event):
         self.drag(event)
         if self.dragging:
-            self.save_position([self.root.winfo_x(), self.root.winfo_y()])
+            self.position = self.visible_origin
+            self.save_position(list(self.position))
         else:
             self.toggle_bubbles()
 
-    def box(self, x, y, w, h, r, col, tag):
-        self.c.create_polygon(
+    @staticmethod
+    def box(canvas, x, y, w, h, r, col, tag):
+        canvas.create_polygon(
             x + r,
             y,
             x + w - r,
@@ -140,15 +187,21 @@ class Pet:
         )
 
     def bubble(self, title, text, language, event=None):
-        c = self.c
+        c = self.bubble_canvas
         if self.countdown is not None:
             self.root.after_cancel(self.countdown)
             self.countdown = None
-        c.delete("bubble")
         if not title:
+            if self.has_bubble:
+                if self.bubble_window is not None:
+                    self.bubble_window.withdraw()
+                self.has_bubble = False
+                self.layout()
+            c.delete("bubble")
             return
-        self.box(2, 4, 328, 181, 22, UI["ink"], "bubble")
-        self.box(4, 6, 324, 177, 21, UI["paper"], "bubble")
+        c.delete("bubble")
+        self.box(c, 2, 4, 328, 181, 22, UI["ink"], "bubble")
+        self.box(c, 4, 6, 324, 177, 21, UI["paper"], "bubble")
         c.create_polygon(147, 181, 166, 201, 185, 181, fill=UI["paper"], tags="bubble")
         header = c.create_text(
             20,
@@ -196,6 +249,11 @@ class Pet:
             short = short[:-3]
             c.itemconfigure(obj, text=short + "…")
         c.tag_bind("bubble", "<Button-1>", lambda e: self.open_list())
+        if not self.has_bubble:
+            self.has_bubble = True
+            self.layout()
+            if self.bubble_window is not None:
+                self.bubble_window.deiconify()
 
     def reset(self):
         if self.timer is not None:
@@ -203,9 +261,14 @@ class Pet:
         self.timer = None
         self.c.delete("impact")
         self.c.itemconfigure(self.item, image=self.idle)
+        if self.animating:
+            self.animating = False
+            self.layout()
 
     def play(self, message):
         self.reset()
+        self.animating = True
+        self.layout()
         self.frame(0, message)
 
     def frame(self, index, message):
@@ -218,7 +281,7 @@ class Pet:
             return
         pose, delay = anim["beats"][index]
         self.c.itemconfigure(self.item, image=self.poses[pose])
-        self.box(232, 257, 94, 30, 14, UI["badge"], "impact")
+        self.box(self.c, 232, 257, 94, 30, 14, UI["badge"], "impact")
         self.c.create_text(
             279, 272, text=message, font=font(10, True), fill="white", tags="impact"
         )

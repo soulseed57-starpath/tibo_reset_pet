@@ -213,4 +213,5 @@ def context_menu(app):
             menu.grab_release()
 
     app.pet.c.bind("<Button-3>", popup)
+    app.pet.bubble_canvas.bind("<Button-3>", popup)
     return menu, languages

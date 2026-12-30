@@ -8,6 +8,55 @@ from tibo_reset_pet.storage import History
 
 @unittest.skipUnless(sys.platform == "win32", "Windows UI")
 class WindowsTests(unittest.TestCase):
+    def test_closed_bubble_reaches_top_right(self):
+        import tkinter as tk
+
+        from tibo_reset_pet.app import App
+        from tibo_reset_pet.settings import UI
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = tk.Tk()
+            self.addCleanup(root.destroy)
+            app = App(root, History(folder), offline=True)
+            root.update()
+            pet = app.pet
+            app.toggle_bubbles()
+            root.update()
+            sw = root.winfo_screenwidth()
+            for event in ("<Motion>", "<ButtonPress-1>"):
+                pet.c.event_generate(event, x=166, y=316)
+            for event in ("<B1-Motion>", "<ButtonRelease-1>"):
+                pet.c.event_generate(event, x=166, y=316, rootx=sw - 1, rooty=0)
+                root.update()
+
+            def check_corner():
+                root.update()
+                self.assertEqual(root.winfo_y(), 0)
+                self.assertEqual(root.winfo_x() + root.winfo_width(), sw)
+                self.assertLess(root.winfo_width(), 160)
+                self.assertLess(root.winfo_height(), 230)
+                self.assertEqual(pet.c.winfo_rooty() + pet.idle_bounds[1], 0)
+                self.assertEqual(pet.c.winfo_rootx() + pet.idle_bounds[2], sw)
+
+            check_corner()
+            app.toggle_bubbles()
+            root.update()
+            self.assertTrue(pet.bubble_window.winfo_viewable())
+            self.assertEqual(pet.bubble_window.winfo_x() + UI["window"][0], sw)
+            self.assertEqual(pet.bubble_window.winfo_y(), 0)
+            self.assertLess(root.winfo_width(), 160)
+            app.toggle_bubbles()
+            check_corner()
+            pet.play("动作预览")
+            root.update()
+            pet.reset()
+            check_corner()
+            self.doCleanups()
+            root = tk.Tk()
+            self.addCleanup(root.destroy)
+            pet = App(root, History(folder), offline=True).pet
+            check_corner()
+
     def test_pet(self):
         import tkinter as tk
 
@@ -18,7 +67,7 @@ class WindowsTests(unittest.TestCase):
             self.addCleanup(root.destroy)
             app = App(root, History(folder), offline=True)
             root.update()
-            canvas = app.pet.c
+            canvas = app.pet.bubble_canvas
             with patch("tibo_reset_pet.pet.time.time", return_value=1798594623):
                 app.render()
                 header, clocks, footer, body = [
@@ -36,25 +85,32 @@ class WindowsTests(unittest.TestCase):
                 app.render()
                 self.assertIsNotNone(app.pet.countdown)
 
-            def click(y):
+            def click(widget, y):
                 for event in ("<Motion>", "<ButtonPress-1>", "<ButtonRelease-1>"):
-                    canvas.event_generate(event, x=166, y=y)
+                    widget.event_generate(event, x=166, y=y)
                 root.update()
 
-            click(270)
+            changes = []
+            root.bind("<Configure>", lambda e: changes.append(e.widget))
+            click(app.pet.c, 270)
+            self.assertFalse(canvas.winfo_viewable())
             self.assertIsNone(app.pet.countdown)
             self.assertFalse(canvas.find_withtag("bubble"))
             self.assertFalse(History(folder).state["bubbles"])
-            click(355)
+            click(app.pet.c, 355)
+            self.assertTrue(canvas.winfo_viewable())
+            self.assertNotIn(root, changes)
+            self.assertNotIn(app.pet.c, changes)
             self.assertTrue(canvas.find_withtag("bubble"))
             self.assertFalse(app.panel.window.winfo_viewable())
-            canvas.event_generate("<ButtonPress-1>", x=166, y=355)
-            canvas.event_generate("<B1-Motion>", x=146, y=355)
-            canvas.event_generate("<ButtonRelease-1>", x=146, y=355)
+            app.pet.c.event_generate("<ButtonPress-1>", x=166, y=355)
+            app.pet.c.event_generate("<B1-Motion>", x=146, y=355)
+            app.pet.c.event_generate("<ButtonRelease-1>", x=146, y=355)
             root.update()
+            self.assertEqual(canvas.winfo_rootx(), app.pet.c.winfo_rootx())
             self.assertTrue(app.bubbles.get())
             self.assertIn("pos", app.history.state)
-            click(85)
+            click(canvas, 85)
             self.assertTrue(app.panel.window.winfo_viewable())
             app.panel.open()
             root.update()
@@ -63,9 +119,9 @@ class WindowsTests(unittest.TestCase):
             self.assertEqual(app.language.get(), "English")
             app.languages.invoke("简体中文")
             app.menu.invoke("显示消息气泡")
-            self.assertFalse(app.pet.c.find_withtag("bubble"))
+            self.assertFalse(canvas.find_withtag("bubble"))
             app.menu.invoke("显示消息气泡")
-            self.assertTrue(app.pet.c.find_withtag("bubble"))
+            self.assertTrue(canvas.find_withtag("bubble"))
             app.panel.search.set("#额度")
             self.assertTrue(app.panel.visible)
             app.received(None)
