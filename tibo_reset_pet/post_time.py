@@ -23,6 +23,14 @@ CLOCK = re.compile(
 )
 
 
+def live_clocks(ts):
+    now = datetime.fromtimestamp(ts, timezone.utc)
+    return (
+        f"本地 {now.astimezone():%m-%d %H:%M:%S}\n"
+        f"美西 {now.astimezone(PACIFIC):%m-%d %H:%M:%S}"
+    )
+
+
 def publication(ts, compact=False):
     local = datetime.fromtimestamp(ts, timezone.utc).astimezone()
     west = datetime.fromtimestamp(ts, PACIFIC)

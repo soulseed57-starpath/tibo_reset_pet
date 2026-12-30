@@ -8,6 +8,7 @@ from tkinter.font import Font
 
 from PIL import Image, ImageTk
 
+from .post_time import live_clocks
 from .settings import ANIMATION as anim
 from .settings import ASSETS, UI
 
@@ -158,23 +159,26 @@ class Pet:
             fill=UI["accent"],
             tags="bubble",
         )
-        bottom = 169
+        clocks = c.create_text(
+            312, 173, anchor="se", justify="right", font=font(-11, True),
+            fill=UI["ink"], tags="bubble",
+        )
         if event:
             footer = c.create_text(
-                20, 173, anchor="sw", font=font(-12, True),
+                20, 173, anchor="sw", font=font(-11, True),
                 fill=UI["accent"], tags="bubble",
             )
 
-            def tick():
-                now = time.time()
+        def tick():
+            now = time.time()
+            c.itemconfigure(clocks, text=live_clocks(now))
+            if event:
                 c.itemconfigure(footer, text=event.display(now))
-                self.countdown = None
-                if now < event.target.timestamp():
-                    self.countdown = self.root.after(1000, tick)
+            self.countdown = self.root.after(1000 - int(now % 1 * 1000), tick)
 
-            tick()
-            bottom = c.bbox(footer)[1] - 9
-            c.create_line(20, bottom + 4, 312, bottom + 4, fill=UI["soft"], tags="bubble")
+        tick()
+        bottom = c.bbox(clocks)[1] - 9
+        c.create_line(20, bottom + 4, 312, bottom + 4, fill=UI["soft"], tags="bubble")
         short = text[: UI["bubble_chars"]]
         if language in ("简体中文", "繁體中文"):
             short = wrap_chinese(short, self.body_font.measure)

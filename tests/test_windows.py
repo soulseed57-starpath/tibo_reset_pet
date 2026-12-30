@@ -21,13 +21,19 @@ class WindowsTests(unittest.TestCase):
             canvas = app.pet.c
             with patch("tibo_reset_pet.pet.time.time", return_value=1798594623):
                 app.render()
-                header, footer, body = [
+                header, clocks, footer, body = [
                     obj for obj in canvas.find_withtag("bubble")
                     if canvas.type(obj) == "text"
                 ]
                 self.assertIn("00:22:57", canvas.itemcget(footer, "text"))
+                self.assertIn("美西 12-29 17:37:03", canvas.itemcget(clocks, "text"))
+                self.assertIn("本地 ", canvas.itemcget(clocks, "text"))
+                self.assertLess(canvas.bbox(footer)[2], canvas.bbox(clocks)[0])
                 self.assertLess(canvas.bbox(header)[2], 328)
                 self.assertLess(canvas.bbox(body)[3], canvas.bbox(footer)[1])
+                self.assertIsNotNone(app.pet.countdown)
+            with patch("tibo_reset_pet.pet.time.time", return_value=1798596001):
+                app.render()
                 self.assertIsNotNone(app.pet.countdown)
 
             def click(y):
@@ -68,6 +74,10 @@ class WindowsTests(unittest.TestCase):
             fresh = {"9999999999999999999": dict(text="Hello", ts=1)}
             app.received(fresh)
             app.received(fresh)
+            self.assertTrue(any(
+                "美西 " in canvas.itemcget(item, "text")
+                for item in canvas.find_withtag("bubble") if canvas.type(item) == "text"
+            ))
             app.pet.play.assert_called_once()
             app.choose(app.history.ids()[6])
             self.assertFalse(app.reacted)
