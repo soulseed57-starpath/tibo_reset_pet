@@ -6,6 +6,7 @@ import time
 import tkinter as tk
 from collections import deque
 
+from .codex_cli import CodexError, ensure_login
 from .detector import classify, reaction
 from .feed import fetch
 from .panel import Panel, context_menu
@@ -32,6 +33,7 @@ class App:
         self.current = history.ids()[0]
         self.reacted = False
         self.busy = False
+        self.signing_in = False
         self.inbox = queue.Queue()
         self.jobs = queue.Queue()
         self.pending = set()
@@ -161,13 +163,16 @@ class App:
     def translate_worker(self):
         while True:
             key, language, text = self.jobs.get()
+            error = None
             try:
                 result = translate(text, language)
+            except CodexError as exc:
+                result, error = "", str(exc)
             except Exception:
                 result = ""
-            self.inbox.put(("translation", (key, language, result)))
+            self.inbox.put(("translation", (key, language, result, error)))
 
-    def translated(self, key, language, text):
+    def translated(self, key, language, text, error=None):
         self.pending.discard((key, language))
         if text:
             self.history.posts[key][language] = text
@@ -178,10 +183,40 @@ class App:
             if key == self.current:
                 self.react()
         elif language == self.language.get() and key == self.current:
-            self.panel.set_notice(
-                "翻译失败，请检查 Codex 登录、网络和剩余额度。"
-            )
+            self.panel.set_notice(error or "翻译失败，请重试或检查 Codex CLI。")
             self.render()
+
+    def login_and_sync(self):
+        self.panel.open()
+        if self.offline or self.signing_in:
+            return
+        self.signing_in = True
+        self.panel.set_account("正在检查 Codex 登录状态…")
+
+        def browser():
+            self.inbox.put(("browser", None))
+
+        def run():
+            try:
+                ensure_login(browser)
+            except CodexError as exc:
+                error = str(exc)
+            except Exception:
+                error = "登录未完成，请重试或运行 codex login"
+            else:
+                error = None
+            self.inbox.put(("login", error))
+
+        threading.Thread(target=run, daemon=True).start()
+
+    def login_finished(self, error):
+        self.signing_in = False
+        if error:
+            self.panel.set_account(error)
+            return
+        self.panel.set_account("Codex 已登录")
+        self.sync()
+        self.request()
 
     def sync(self):
         if self.offline or self.busy:
@@ -232,6 +267,10 @@ class App:
             kind, data = self.inbox.get_nowait()
             if kind == "rss":
                 self.received(data)
+            elif kind == "browser":
+                self.panel.set_account("请在浏览器中完成 Codex 登录")
+            elif kind == "login":
+                self.login_finished(data)
             else:
                 self.translated(*data)
         self.root.after(UI["queue_ms"], self.pump)

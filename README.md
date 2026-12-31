@@ -17,25 +17,17 @@
 
 ## 安装
 
-需要 Windows 10 或 11、Python 3.10 及以上版本（含 Tk 和 pip）。在仓库根目录打开 PowerShell。
+需要 Windows 10 或 11、Python 3.10 及以上版本（含 Tk 和 pip），以及带插件命令的 Codex 桌面版或 [Codex CLI](https://developers.openai.com/codex/cli/)。
 
-```powershell
-python -m pip install -r requirements.txt
-python -B tibo_reset_pet/desk.pyw
-```
+1. 下载并解压完整仓库，或用 Git 克隆到本机。双击根目录的 [install.cmd](install.cmd)。安装器自动从 PATH 和 Codex 桌面版目录查找 CLI，安装 Python 依赖，注册本地市场并安装或更新 `tibo-desk@tibo-local`。
+2. 双击桌面上的 **Tibo Reset Pet** 快捷方式。也可以在 Codex 新会话里说“打开 Tibo 桌宠”。
+3. 要翻译新帖，右键选择 **Codex 登录并同步**。已登录会直接同步，未登录时按浏览器提示操作。只看公开动态无需登录。
 
-之后双击项目根目录的 [Start.cmd](Start.cmd) 也能启动。启动器使用 PATH 中的 `pythonw.exe`。遇到问题时用上面的命令查看错误。桌宠只运行一个实例。
+### v1.9.0 升级说明
 
-- **只看动态**　无须安装 Codex。程序自带 25 条历史样本及中文翻译。右键关闭“自动翻译新帖”可停止自动翻译请求。
-- **翻译新帖**　安装 [Codex CLI](https://developers.openai.com/codex/cli/)，运行 `codex login` 并用 `codex login status` 确认登录。桌宠调用本机 CLI，翻译可能消耗账户额度。
-- **从 Codex 启动**　可选。使用支持插件的 CLI，在仓库根目录执行以下命令，再打开新会话，输入“打开 Tibo 桌宠”或“总结 Tibo 最近的重置动态”。
-
-```powershell
-codex plugin marketplace add .
-codex plugin add tibo-desk@tibo-local
-```
-
-插件 ID 保留旧名称以兼容已有安装。Codex 会使用插件缓存副本。修改源码后重新执行第二条命令并退出旧窗口，再启动新版。开发时直接从仓库运行更方便。
+- **启动方式变更**　原来的 `Start.cmd` 已移除。右键退出旧版桌宠，在原目录更新仓库并运行 `install.cmd`。安装器会更新同一个桌面快捷方式，保留本地历史、译文和偏好设置。请保留仓库目录供后续更新使用。
+- **登录和同步**　右键选择“Codex 登录并同步”，在动态记录右上角查看登录结果。只想刷新公开动态时选“立即刷新”。程序自带 25 条历史样本及中文翻译。
+- **翻译故障排查**　旧版的“翻译失败”提示无法判断是否已登录。新版会单独提示找不到 CLI、需要登录、网络连接失败、超时或额度受限等情况。已登录但翻译失败时，可按提示排查，再选“翻译当前动态”重试。
 
 ## 操作
 
@@ -48,6 +40,7 @@ codex plugin add tibo-desk@tibo-local
 | 点气泡或右键选“动态列表” | 打开动态列表，搜索原文或译文，点“额度”筛选相关消息 |
 | 点列表中的一条动态 | 切换气泡，查看详情。点“原帖”在浏览器打开 X |
 | 右键人物或气泡 | 打开动态列表、立即刷新、前后翻页、回到最新或退出 |
+| 右键 → Codex 登录并同步 | 检查登录状态，成功后刷新一次公开动态，并补译当前选中且没有译文的帖子。也可在动态列表或详情正文上右键操作 |
 | 右键 → 翻译语言 | 同时切换界面和译文语言，支持简体中文、繁体中文、英语、日语、韩语、法语、德语、西班牙语、葡萄牙语、意大利语、俄语或阿拉伯语 |
 | 右键 → 显示消息气泡 | 隐藏或恢复气泡，不影响接收新帖 |
 
@@ -74,7 +67,7 @@ codex plugin add tibo-desk@tibo-local
 
 ## 配置
 
-唯一需要编辑的运行配置是 [tibo_reset_pet/config.json](tibo_reset_pet/config.json)。使用 UTF-8 编码，保存后退出并重启。规则、单词和播放时序也放在这里。
+运行配置是 [tibo_reset_pet/config.json](tibo_reset_pet/config.json)。使用 UTF-8 编码。修改仓库里的配置后，重新运行安装器并重启桌宠。规则、单词和播放时序也放在这里。
 
 | 分组 | 常用参数 |
 | --- | --- |
@@ -96,7 +89,7 @@ codex plugin add tibo-desk@tibo-local
 | 翻译 | 将所选公开帖文和目标语言交给 Codex CLI。使用临时目录、只读沙箱和临时会话。服务端数据处理取决于账户和服务设置 |
 | 本地历史 | 以明文 JSON 保存动态、译文和桌宠偏好。不要提交或分享个人缓存 |
 
-自动翻译默认开启，也会处理选中的未翻译历史帖。关闭后，主动更改语言或点击“翻译当前动态”仍可发起请求。命中缓存会直接显示，选择 English 显示原文。无需在配置中填写密钥。
+自动翻译默认开启，也会处理选中的未翻译历史帖。关闭后，主动更改语言、选择“翻译当前动态”或“Codex 登录并同步”仍可发起翻译并消耗账户额度。命中缓存会直接显示，选择 English 显示原文。登录由本机 Codex CLI 处理，桌宠不保存登录凭据。需要排查时可用 `codex login status` 检查，或运行 `codex login` 登录。
 
 ## 开发和数据
 

@@ -8,6 +8,48 @@ from tibo_reset_pet.storage import History
 
 @unittest.skipUnless(sys.platform == "win32", "Windows UI")
 class WindowsTests(unittest.TestCase):
+    def test_login_and_sync_menu(self):
+        import tkinter as tk
+
+        from tibo_reset_pet.app import App
+        from tibo_reset_pet.codex_cli import CodexError
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = tk.Tk()
+            self.addCleanup(root.destroy)
+            app = App(root, History(folder), offline=True)
+            app.offline = False
+            app.auto.set(False)
+            app.sync = Mock()
+            app.history.posts[app.current].pop("简体中文", None)
+            self.assertTrue(app.panel.detail.bind("<Button-3>"))
+            with (
+                patch("tibo_reset_pet.app.ensure_login") as login,
+                patch("tibo_reset_pet.app.threading.Thread") as thread,
+                patch.object(root, "after"),
+            ):
+                thread.return_value.start.side_effect = lambda: thread.call_args.kwargs["target"]()
+                login.side_effect = CodexError("无法检查 Codex 登录状态")
+                app.menu.invoke("Codex 登录并同步")
+                app.pump()
+                self.assertIn("无法检查", app.panel.account.cget("text"))
+                app.sync.assert_not_called()
+                self.assertTrue(app.jobs.empty())
+                login.side_effect = lambda browser: browser()
+                app.menu.invoke("Codex 登录并同步")
+                app.menu.invoke("Codex 登录并同步")
+                app.pump()
+                app.sync.assert_called_once()
+                self.assertEqual(login.call_count, 2)
+                self.assertEqual(app.jobs.qsize(), 1)
+                self.assertIn("已登录", app.panel.account.cget("text"))
+                app.translated(app.current, "简体中文", "译文")
+                app.menu.invoke("Codex 登录并同步")
+                app.pump()
+                self.assertEqual(app.jobs.qsize(), 1)
+                app.languages.invoke("English")
+                self.assertEqual(app.panel.account.cget("text"), "Signed in to Codex")
+
     def test_closed_bubble_reaches_top_right(self):
         import tkinter as tk
 

@@ -10,27 +10,21 @@ This Windows desktop pet taps a red RESET button to announce new posts. Click th
 
 The pet checks a third-party RSS feed every five minutes by default. Posts can be delayed or missing. The countdown reflects the announcement. Only your account’s usage page can confirm your remaining quota. This unofficial project has no affiliation with OpenAI, X, or Tibo.
 
-## Run on Windows
+## Install on Windows
 
-On Windows 10 or 11, install Python 3.10 or later with Tk and pip. Open PowerShell in the repository root and run
+On Windows 10 or 11, install Python 3.10 or later with Tk and pip and a plugin-capable Codex desktop app or CLI. Clone the repository or extract the full ZIP, then double-click [install.cmd](install.cmd). It finds Codex on PATH or in the desktop app’s installation folder, installs Python dependencies, registers the local marketplace and installs the plugin. Open **Tibo Reset Pet** on your desktop.
 
-```powershell
-python -m pip install -r requirements.txt
-python -B tibo_reset_pet/desk.pyw
-```
+Right-click the pet and choose **翻译语言 → English** to switch from the default Chinese interface to English and read the original posts. The menu offers 12 languages.
 
-Right-click the pet and choose **翻译语言 → English** to switch from the default Chinese interface to English and read the original posts. The menu offers 12 languages. For later launches, double-click [Start.cmd](Start.cmd).
+Reading public posts requires no sign-in. Right-click the pet and choose **Sign in to Codex and sync** to check your session, sign in through the browser if needed, refresh once and retry the selected post’s missing translation. This manual action works even with **Auto-translate new posts** turned off. Translation sends the public post and target language to Codex and may use your quota. Automatic translation is on by default. Codex manages credentials. History and preferences are stored locally in plain text.
 
-Reading posts works without Codex. To translate new posts, install the [Codex CLI](https://developers.openai.com/codex/cli/) and run `codex login`. Automatic translation is enabled by default and may use your Codex quota. Turn it off under **Auto-translate new posts**. Translation requests send the public post and target language to Codex. History and preferences are stored locally in plain text.
+### Upgrading to v1.9.0
 
-## Install the optional Codex plugin
+- The desktop shortcut replaces `Start.cmd`. Quit the old pet, update the repository in place and run `install.cmd` again. The installer updates the same shortcut and keeps your history, translations and preferences. Keep the repository folder for future updates.
+- Check the top right of **Post history** for the sign-in result. Choose **Refresh now** to refresh the public feed without checking sign-in.
+- A translation failure alone does not tell you whether you are signed in. The pet now reports a missing CLI, sign-in issues, connection failures, timeouts and usage limits separately when it can identify the cause. Choose **Translate this post** to retry.
 
-With a plugin-enabled Codex CLI, run these commands from the repository root
-
-```powershell
-codex plugin marketplace add .
-codex plugin add tibo-desk@tibo-local
-```
+## Use the plugin in Codex
 
 Start a new Codex session and try asking
 

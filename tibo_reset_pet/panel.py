@@ -65,6 +65,9 @@ class Panel:
         top = bar()
         label(top, "Tibo", 19)
         label(top, f"   @{FEED['handle']}   /   X", 10, green)
+        self.account = label(top, "", 9, green)
+        self.account.pack_configure(side="right")
+        self.account.configure(wraplength=w - 250, justify="right")
         self.status = label(bar(), "", 9, green)
         self.search = tk.StringVar()
         f = bar()
@@ -126,6 +129,10 @@ class Panel:
     def set_status(self, message, **values):
         self.sync_message = message, values
         self.status.config(text=self.tr(message, **values))
+
+    def set_account(self, message):
+        self.captions[self.account] = message
+        self.account.config(text=self.tr(message))
 
     def set_notice(self, message):
         self.notice_message = message
@@ -224,6 +231,7 @@ def context_menu(app):
     menu.add_command(label="下一条", command=lambda: app.step(-1))
     menu.add_command(label="回到最新", command=lambda: app.choose(app.history.ids()[0]))
     menu.add_separator()
+    menu.add_command(label="Codex 登录并同步", command=app.login_and_sync)
     menu.add_cascade(label="翻译语言", menu=languages)
     menu.add_command(label="翻译当前动态", command=app.request)
     menu.add_checkbutton(label="自动翻译新帖", variable=app.auto, command=app.settings)
@@ -257,4 +265,6 @@ def context_menu(app):
 
     app.pet.c.bind("<Button-3>", popup)
     app.pet.bubble_canvas.bind("<Button-3>", popup)
+    app.panel.listbox.bind("<Button-3>", popup)
+    app.panel.detail.bind("<Button-3>", popup)
     return menu, languages, localize

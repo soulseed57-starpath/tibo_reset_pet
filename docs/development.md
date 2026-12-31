@@ -9,12 +9,16 @@ python -B tibo_reset_pet/desk.pyw --test
 python -B record_demo.py
 ```
 
+开发时可用 `python -B tibo_reset_pet/desk.pyw` 直接运行源码，退出已打开的桌宠后再测试另一版本。桌面快捷方式使用 Codex 插件缓存，改完源码需要重新执行 `install.cmd` 才能更新缓存。
+
 只想查看最近动态可运行 `python -X utf8 tibo_reset_pet/desk.pyw --latest`。这个命令会请求 RSS，失败后读取本地记录。可选代码检查使用 `ruff check .` 和 `ruff format --check .`。
 
 ## 模块
 
 | 文件 | 职责 |
 | --- | --- |
+| `install.cmd`、`install.py` | 自动安装依赖和本地 Codex 插件，以 CLI 返回的安装路径创建桌面快捷方式。命令行安装可用 `install.cmd --install` |
+| `codex_cli.py` | 安装和翻译共用的 CLI 查找、登录检查和浏览器登录 |
 | `desk.pyw`、`main.py` | 从源码或插件缓存启动，处理命令行选项和单实例互斥 |
 | `settings.py` | 加载和校验唯一的运行配置 |
 | `app.py` | 协调选择、提醒、翻译队列和 UI 更新 |
