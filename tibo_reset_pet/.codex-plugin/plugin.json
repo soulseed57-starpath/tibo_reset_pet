@@ -1,6 +1,6 @@
 {
   "name": "tibo-desk",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "description": "Follow Tibo’s Codex usage limit and quota reset announcements on X with a Windows desktop pet. Translate posts and see reset times in your time zone.",
   "repository": "https://github.com/soulseed57-starpath/tibo_reset_pet",
   "keywords": [

@@ -2,6 +2,7 @@
   "feed": {
     "handle": "thsottiaux",
     "rss": "https://www.nitter.cf/{handle}/rss",
+    "archive": "https://codex-reset.com/api/feed",
     "profile": "https://x.com/{handle}",
     "poll_seconds": 300,
     "timeout_seconds": 20,

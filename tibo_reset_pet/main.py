@@ -14,7 +14,7 @@ def latest(history):
     language = history.state.get("lang", DEFAULT)
     try:
         history.merge(fetch())
-        print("RSS · local time")
+        print("Public feed · local time")
     except Exception:
         print("Offline cache · local time")
     for key in history.ids()[: FEED["latest_count"]]:

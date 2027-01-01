@@ -8,7 +8,9 @@ This Windows desktop pet taps a red RESET button to announce new posts. Click th
 
 ![Tibo pressing RESET during a replay of a saved post at half speed](Demo.gif)
 
-The pet checks a third-party RSS feed every five minutes by default. Posts can be delayed or missing. The countdown reflects the announcement. Only your account’s usage page can confirm your remaining quota. This unofficial project has no affiliation with OpenAI, X, or Tibo.
+The pet checks a [third-party RSS feed](https://www.nitter.cf/thsottiaux/rss) every five minutes by default. If the feed fails, has no usable posts or appears truncated, the pet also queries [codex-reset.com](https://codex-reset.com/api/feed). This service covers a subset of posts and may include replies. Set `feed.archive` to an empty string to disable the backup. When a full post replaces a truncated preview, the pet discards translations of the preview without repeating the alert. Open the post to scroll through the full text and translate it again.
+
+Posts can be delayed or missing. The countdown reflects the announcement. Only your account’s usage page can confirm your remaining quota. This unofficial project has no affiliation with OpenAI, X, or Tibo.
 
 ## Install on Windows
 

@@ -8,6 +8,39 @@ from tibo_reset_pet.storage import History
 
 @unittest.skipUnless(sys.platform == "win32", "Windows UI")
 class WindowsTests(unittest.TestCase):
+    def test_full_post_replaces_in_flight_preview(self):
+        import tkinter as tk
+
+        from tibo_reset_pet.app import App
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = tk.Tk()
+            self.addCleanup(root.destroy)
+            app = App(root, History(folder), offline=True)
+            key = app.current
+            app.toggle_bubbles()
+            app.offline = False
+            app.history.posts[key] = dict(text="Shi…", ts=1)
+            app.request()
+            full = "Shipping now.\n" * 50 + "Last paragraph."
+            app.received({key: dict(text=full, ts=1)})
+            self.assertEqual(app.jobs.get_nowait(), (key, "简体中文", "Shi…"))
+            self.assertEqual(app.jobs.get_nowait(), (key, "简体中文", full))
+            app.translated(key, "简体中文", "旧译文", source="Shi…")
+            app.request()
+            self.assertTrue(app.jobs.empty())
+            self.assertNotIn("简体中文", app.history.posts[key])
+            app.translated(key, "简体中文", "完整译文", source=full)
+            app.panel.open()
+            root.update()
+            detail = app.panel.detail
+            self.assertIn("完整译文", detail.get("1.0", "end"))
+            self.assertIn("Last paragraph.", detail.get("1.0", "end"))
+            self.assertLess(detail.yview()[1], 1)
+            detail.yview_moveto(1)
+            self.assertEqual(detail.yview()[1], 1)
+            self.assertEqual(History(folder).posts[key]["简体中文"], "完整译文")
+
     def test_login_and_sync_menu(self):
         import tkinter as tk
 

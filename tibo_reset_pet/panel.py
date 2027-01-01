@@ -101,8 +101,10 @@ class Panel:
         self.notice = label(bar(), "", 9, green)
         for widget in (self.status, self.notice, self.stamp):
             widget.configure(justify="left", wraplength=w - (180 if widget is self.stamp else 40))
+        detail_frame = tk.Frame(panel, bg=paper)
+        detail_frame.pack(fill="both", expand=True, padx=18, pady=(0, 15))
         self.detail = tk.Text(
-            panel,
+            detail_frame,
             wrap="word",
             font=font(11),
             padx=14,
@@ -112,7 +114,10 @@ class Panel:
             bg="white",
             fg=ink,
         )
-        self.detail.pack(fill="both", expand=True, padx=18, pady=(0, 15))
+        scroll = ttk.Scrollbar(detail_frame, command=self.detail.yview)
+        scroll.pack(side="right", fill="y")
+        self.detail.configure(yscrollcommand=scroll.set)
+        self.detail.pack(fill="both", expand=True)
         self.detail.tag_config("head", foreground=green, font=font(10, True))
         self.visible = []
 

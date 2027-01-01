@@ -5,6 +5,7 @@ import os
 import time
 from pathlib import Path
 
+from .feed import expands
 from .settings import ASSETS, CONFIG
 
 
@@ -55,7 +56,10 @@ class History:
             (i for i in items if i not in self.posts and int(i) > newest), key=int
         )
         for i, post in items.items():
-            self.posts.setdefault(i, post)
+            cached = self.posts.get(i)
+            if cached is None or expands(cached["text"], post["text"]):
+                # Translations belong to the exact source text, never its preview.
+                self.posts[i] = post
         return fresh
 
     def save(self):

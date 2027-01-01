@@ -16,9 +16,11 @@ def load(path=ROOT / "config.json"):
     )
     if not re.fullmatch("[A-Za-z0-9_]{1,15}", feed["handle"]):
         raise ValueError("feed.handle")
-    for field in ("rss", "profile"):
+    for field in ("rss", "profile", "archive"):
+        if field == "archive" and not feed.get(field):
+            continue
         url = urlsplit(feed[field].format(handle=feed["handle"]))
-        if url.scheme != "https" or not url.hostname or url.username:
+        if url.scheme != "https" or not url.hostname or url.username is not None:
             raise ValueError("feed." + field)
     for group, fields in [
         (feed, "poll_seconds timeout_seconds max_bytes latest_count"),

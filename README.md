@@ -44,7 +44,9 @@
 | 右键 → 翻译语言 | 同时切换界面和译文语言，支持简体中文、繁体中文、英语、日语、韩语、法语、德语、西班牙语、葡萄牙语、意大利语、俄语或阿拉伯语 |
 | 右键 → 显示消息气泡 | 隐藏或恢复气泡，不影响接收新帖 |
 
-默认每 5 分钟读取一次[第三方 RSS](https://www.nitter.cf/thsottiaux/rss)。服务可能延迟、缺帖或停服，退出后停止检查。多条新帖按发布时间从早到晚依次提醒，重复刷新不会反复提示。历史消息由你主动选择。
+默认每 5 分钟读取一次[第三方 RSS](https://www.nitter.cf/thsottiaux/rss)。请求失败或没有可用记录时，自动读取 [codex-reset.com 公开动态](https://codex-reset.com/api/feed)。RSS 正文疑似截断时，也会从该接口查找同一帖子的全文。两个来源都不可用时继续显示本地记录，下次轮询重试。备用源只收录部分动态，可能包含回复。退出后停止检查。
+
+多条新帖按发布时间从早到晚依次提醒。气泡只显示预览，点开后可在详情区滚动阅读。同步到同一条动态的全文时，桌宠会补全被截断的原文并移除对应的旧译文，不会重复提醒。开启自动翻译后，选中这条动态即可重新翻译。
 
 ## 立绘与动作
 
@@ -71,7 +73,7 @@
 
 | 分组 | 常用参数 |
 | --- | --- |
-| `feed` | `rss` 地址、`poll_seconds` 检查间隔、超时、响应大小、CLI 输出数量 |
+| `feed` | `rss` 主地址、`archive` 备用 JSON 接口（留空可关闭）、`poll_seconds` 检查间隔、超时、响应大小、CLI 输出数量 |
 | `translation` | `language` 默认语言、`automatic` 自动翻译、可选语言、翻译超时及推理强度 |
 | `storage` | 本地数据目录名和缓存文件名 |
 | `ui` | 置顶、默认气泡、字体、配色、窗口尺寸、提醒间隔 |
@@ -85,7 +87,7 @@
 | 环节 | 数据去向 |
 | --- | --- |
 | 关键词判断、动画和搜索 | 在本机运行，不调用模型 |
-| 刷新 | RSS 服务会接收请求和网络地址。点原帖或主页时浏览器访问 X |
+| 刷新 | RSS 服务和按需访问的 codex-reset.com 会收到请求和网络地址。点原帖或主页时浏览器访问 X |
 | 翻译 | 将所选公开帖文和目标语言交给 Codex CLI。使用临时目录、只读沙箱和临时会话。服务端数据处理取决于账户和服务设置 |
 | 本地历史 | 以明文 JSON 保存动态、译文和桌宠偏好。不要提交或分享个人缓存 |
 
@@ -95,7 +97,7 @@
 
 [模块职责与测试](docs/development.md) · [历史样本索引](docs/archive_analysis.json) · [词频统计](docs/observations.json)
 
-历史规则参考了 [Codex Reset News 归档](https://www.codexreset-news.com/api/v1/tibo/history) 和 [codex-reset.com 事件记录](https://codex-reset.com/api/feed)。Data: codex-reset.com。562 条公开归档中包含第三方摘要和截断文本，未覆盖全部推文。历史统计仅供复核，运行时不会请求这两个接口。
+历史规则参考了 [Codex Reset News 归档](https://www.codexreset-news.com/api/v1/tibo/history) 和 [codex-reset.com 事件记录](https://codex-reset.com/api/feed)。Data: codex-reset.com。562 条公开归档中包含第三方摘要和截断文本，未覆盖全部推文。历史统计仅供复核。运行时只从备用接口提取账号、原帖链接和发布时间均可核对的动态，忽略事件摘要。
 
 ## 许可证
 

@@ -106,7 +106,7 @@ class App:
         title += "\n" + publication(post["ts"], compact=True, language=language)
         text = tr or (
             self.panel.tr("正在翻译成{lang}…", lang=language)
-            if (self.current, language) in self.pending
+            if self.translation_job() in self.pending
             else post["text"]
         )
         self.pet.bubble(
@@ -123,7 +123,7 @@ class App:
 
     def update_notice(self):
         language = self.language.get()
-        if (self.current, language) in self.pending:
+        if self.translation_job() in self.pending:
             self.panel.set_notice("正在调用 Codex…")
         elif self.history.posts[self.current].get(language):
             self.panel.set_notice("已收到译文")
@@ -144,21 +144,24 @@ class App:
         keys = self.history.ids()
         self.choose(keys[(keys.index(self.current) + delta) % len(keys)])
 
+    def translation_job(self):
+        key = self.current
+        return key, self.language.get(), self.history.posts[key]["text"]
+
     def request(self):
-        language = self.language.get()
-        job = self.current, language
-        post = self.history.posts[self.current]
+        job = self.translation_job()
+        key, language, _ = job
         if (
             self.offline
             or language == TRANSLATION["source_language"]
             or job in self.pending
-            or post.get(language)
+            or self.history.posts[key].get(language)
         ):
             return
         self.pending.add(job)
         self.panel.set_notice("正在调用 Codex…")
         self.render()
-        self.jobs.put((self.current, language, post["text"]))
+        self.jobs.put(job)
 
     def translate_worker(self):
         while True:
@@ -170,10 +173,15 @@ class App:
                 result, error = "", str(exc)
             except Exception:
                 result = ""
-            self.inbox.put(("translation", (key, language, result, error)))
+            self.inbox.put(("translation", (key, language, result, error, text)))
 
-    def translated(self, key, language, text, error=None):
-        self.pending.discard((key, language))
+    def translated(self, key, language, text, error=None, source=None):
+        current_text = self.history.posts[key]["text"]
+        if source is None:
+            source = current_text
+        self.pending.discard((key, language, source))
+        if current_text != source:
+            return
         if text:
             self.history.posts[key][language] = text
             self.persist()
@@ -250,6 +258,7 @@ class App:
         if not data:
             self.panel.set_status("同步失败 · 显示本地记录，稍后自动重试")
             return
+        previous = self.translation_job()
         self.alerts.extend(self.history.merge(data))
         self.persist()
         self.rebuild()
@@ -261,6 +270,10 @@ class App:
         )
         if self.alert_timer is None:
             self.show_next()
+        if self.current == previous[0] and self.translation_job() != previous:
+            self.update_notice()
+            if self.auto.get() or previous in self.pending:
+                self.request()
 
     def pump(self):
         while not self.inbox.empty():

@@ -11,7 +11,7 @@ python -B record_demo.py
 
 开发时可用 `python -B tibo_reset_pet/desk.pyw` 直接运行源码，退出已打开的桌宠后再测试另一版本。桌面快捷方式使用 Codex 插件缓存，改完源码需要重新执行 `install.cmd` 才能更新缓存。
 
-只想查看最近动态可运行 `python -X utf8 tibo_reset_pet/desk.pyw --latest`。这个命令会请求 RSS，失败后读取本地记录。可选代码检查使用 `ruff check .` 和 `ruff format --check .`。
+只想查看最近动态可运行 `python -X utf8 tibo_reset_pet/desk.pyw --latest`。这个命令与桌宠共用 RSS 和备用 JSON 接口，两者都失败后读取本地记录。可选代码检查使用 `ruff check .` 和 `ruff format --check .`。
 
 ## 模块
 
@@ -22,7 +22,7 @@ python -B record_demo.py
 | `desk.pyw`、`main.py` | 从源码或插件缓存启动，处理命令行选项和单实例互斥 |
 | `settings.py` | 加载和校验唯一的运行配置 |
 | `app.py` | 协调选择、提醒、翻译队列和 UI 更新 |
-| `feed.py` | 抓取 RSS、校验账号和数字 ID、重建原帖链接 |
+| `feed.py` | 抓取 RSS、按需从备用 JSON 接口补全动态、校验账号和数字 ID、重建原帖链接 |
 | `storage.py` | 合并内置样本与用户缓存，识别新增记录，原子替换历史文件 |
 | `detector.py` | 分离单词动画触发和状态分类，全程离线 |
 | `translation.py` | 通过标准输入把单条消息交给 Codex CLI |
